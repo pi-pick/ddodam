@@ -127,8 +127,26 @@
   }
   .tags li.gold{color:var(--accent-ink);background:var(--gold-soft);border-color:color-mix(in srgb, var(--gold) 34%, transparent)}
 
+  /* ---------- business inquiry ---------- */
+  .inquiry{
+    display:inline-flex;align-items:center;gap:7px;
+    margin:16px auto 0;padding:9px 18px;
+    font-size:.82rem;font-weight:780;letter-spacing:-.01em;text-decoration:none;
+    color:var(--accent-ink);background:var(--surface);
+    border:1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+    border-radius:999px;box-shadow:var(--shadow);
+    transition:background .16s ease,border-color .16s ease,transform .14s ease,box-shadow .16s ease;
+  }
+  .inquiry .ico{font-size:.95rem;line-height:1}
+  .inquiry:hover{
+    background:var(--accent-soft);border-color:color-mix(in srgb, var(--accent) 55%, transparent);
+    transform:translateY(-1px);box-shadow:var(--shadow-lg);
+  }
+  .inquiry:active{transform:translateY(0)}
+
   /* ---------- link rows ---------- */
-  .links{display:grid;gap:9px;margin:22px 0 0;padding:0;list-style:none}
+  nav.channels{margin-top:30px}
+  .links{display:grid;gap:9px;margin:0;padding:0;list-style:none}
   .link-row{
     display:flex;align-items:center;gap:12px;
     background:var(--surface);border:1px solid var(--line);border-radius:16px;
@@ -153,7 +171,7 @@
   .link-row.primary .link-txt em{color:var(--accent-ink)}
 
   /* ---------- picks ---------- */
-  .picks{margin-top:30px}
+  .picks{margin-top:26px}
   .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;flex-wrap:wrap}
   h2{margin:0;font-size:1.14rem;letter-spacing:-0.035em;font-weight:840}
   .date-chip{
@@ -287,9 +305,36 @@
       <li class="gold">매일 07:10 추천템 새로 담기</li>
       <li>가격·후기 직접 확인</li>
     </ul>
+    <a class="inquiry" href="mailto:ws01corp@gmail.com?subject=%5B%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%20%ED%83%90%EC%A0%95%20%EB%98%90%EB%8B%B4%5D%20%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4%2F%ED%98%91%EC%97%85%20%EB%AC%B8%EC%9D%98">
+      <span class="ico" aria-hidden="true">✉️</span>
+      <span>비즈니스 문의</span>
+    </a>
   </section>
 
-  <nav aria-label="또담 채널">
+  <section class="picks" aria-labelledby="picks-title">
+    <div class="sec-head">
+      <h2 id="picks-title">🔥 오늘의 또담 추천템</h2>
+      <span class="date-chip" id="updated-chip">기준일 불러오는 중</span>
+      <p class="sec-sub">골드박스가 열리는 아침 7시, 직접 확인한 특가만 다시 담아요.</p>
+    </div>
+
+    <p class="notice">
+      <span aria-hidden="true">ℹ️</span>
+      <span id="notice-text">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+    </p>
+
+    <ul class="prod-list" id="product-list" aria-busy="true">
+      <li class="skel" aria-hidden="true"></li>
+      <li class="skel" aria-hidden="true"></li>
+      <li class="skel" aria-hidden="true"></li>
+      <li class="skel" aria-hidden="true"></li>
+      <li class="skel" aria-hidden="true"></li>
+      <li class="skel" aria-hidden="true"></li>
+    </ul>
+    <p class="empty-pick" id="empty-pick">오늘의 추천템을 정리하고 있어요. 잠시 뒤 다시 확인해 주세요 🔍</p>
+  </section>
+
+  <nav class="channels" aria-label="또담 채널">
     <ul class="links">
       <li>
         <a class="link-row primary" href="https://cshop.naver.com/ddosa_sensei" target="_blank" rel="noopener noreferrer">
@@ -343,29 +388,6 @@
       </li>
     </ul>
   </nav>
-
-  <section class="picks" aria-labelledby="picks-title">
-    <div class="sec-head">
-      <h2 id="picks-title">🔥 오늘의 또담 추천템</h2>
-      <span class="date-chip" id="updated-chip">기준일 불러오는 중</span>
-      <p class="sec-sub">골드박스가 열리는 아침 7시, 직접 확인한 특가만 다시 담아요.</p>
-    </div>
-
-    <p class="notice">
-      <span aria-hidden="true">ℹ️</span>
-      <span id="notice-text">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
-    </p>
-
-    <ul class="prod-list" id="product-list" aria-busy="true">
-      <li class="skel" aria-hidden="true"></li>
-      <li class="skel" aria-hidden="true"></li>
-      <li class="skel" aria-hidden="true"></li>
-      <li class="skel" aria-hidden="true"></li>
-      <li class="skel" aria-hidden="true"></li>
-      <li class="skel" aria-hidden="true"></li>
-    </ul>
-    <p class="empty-pick" id="empty-pick">오늘의 추천템을 정리하고 있어요. 잠시 뒤 다시 확인해 주세요 🔍</p>
-  </section>
 
   <footer class="site-foot">
     <span class="foot-brand">
