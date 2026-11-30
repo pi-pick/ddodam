@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>장바구니 탐정 또담 | @pi_ddodam</title>
+<meta name="description" content="장바구니에 또 담아버린 꿀템 &amp; 특가를 파헤치는 또담 탐정 🔍 매일 아침 새로 담는 오늘의 추천템과 크리에이터샵·블로그·스레드·인스타그램 링크를 한곳에 모았어요.">
+<meta name="theme-color" content="#faf5ec">
+<link rel="canonical" href="https://ugeniussss.github.io/ugeniussss.github.io-pi-ddodam-/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="장바구니 탐정 또담 | @pi_ddodam">
+<meta property="og:site_name" content="장바구니 탐정 또담">
+<meta property="og:description" content="오늘의 꿀템·특가를 또 담아왔어요. 매일 아침 새로 담는 추천템과 또담의 모든 채널을 한곳에서.">
+<meta property="og:url" content="https://ugeniussss.github.io/ugeniussss.github.io-pi-ddodam-/">
+<meta property="og:image" content="https://ugeniussss.github.io/ugeniussss.github.io-pi-ddodam-/assets/ddodam-profile.png">
+<meta property="og:image:alt" content="탐정 모자와 장바구니를 든 크림색 강아지 캐릭터">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ugeniussss.github.io/ugeniussss.github.io-pi-ddodam-/assets/ddodam-profile.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+<style>
+  :root{
+    --bg:#faf5ec;
+    --surface:#fffdf8;
+    --surface-2:#f3ead9;
+    --surface-3:#efe3cf;
+    --ink:#2b2622;
+    --muted:#6f6559;
+    --line:#e6d9c4;
+    --line-strong:#d6c5a9;
+    --accent:#c2622f;
+    --accent-ink:#a44f22;
+    --accent-soft:#f8e7d9;
+    --gold:#d9a441;
+    --gold-soft:#fbefd4;
+    --sage:#6f8a63;
+    --shadow:0 1px 2px rgba(58,42,28,.05), 0 12px 32px -18px rgba(58,42,28,.28);
+    --shadow-lg:0 2px 6px rgba(58,42,28,.07), 0 26px 54px -30px rgba(58,42,28,.45);
+    --glow:rgba(226,196,150,.55);
+    --radius:20px;
+  }
+  [data-theme="dark"]{
+    --bg:#191512;
+    --surface:#231d19;
+    --surface-2:#2c2420;
+    --surface-3:#332a24;
+    --ink:#f4ebe0;
+    --muted:#b3a696;
+    --line:#3a2f28;
+    --line-strong:#4a3c32;
+    --accent:#e58d58;
+    --accent-ink:#f0a377;
+    --accent-soft:#3a2619;
+    --gold:#e0b45a;
+    --gold-soft:#3a2f18;
+    --sage:#9dba8e;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 14px 34px -20px rgba(0,0,0,.8);
+    --shadow-lg:0 2px 8px rgba(0,0,0,.5), 0 30px 60px -32px rgba(0,0,0,.9);
+    --glow:rgba(194,98,47,.22);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;min-height:100vh;
+    background:
+      radial-gradient(760px 420px at 50% -6%, var(--glow), transparent 72%),
+      var(--bg);
+    color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+    line-height:1.65;letter-spacing:-0.005em;word-break:keep-all;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  .page{width:100%;max-width:520px;margin:0 auto;padding:14px 18px 46px}
+
+  /* ---------- top bar ---------- */
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:4px 2px 10px}
+  .brand{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:750;color:var(--muted);letter-spacing:-.01em}
+  .brand img{width:26px;height:26px;border-radius:50%;object-fit:cover;border:1px solid var(--line-strong);box-shadow:0 3px 8px -5px rgba(58,42,28,.6)}
+  .theme-switch{display:inline-flex;align-items:center;gap:2px;padding:3px;background:var(--surface-2);border:1px solid var(--line);border-radius:999px;flex:none}
+  .theme-switch button{
+    appearance:none;border:0;background:transparent;color:var(--muted);
+    width:32px;height:26px;border-radius:999px;display:grid;place-items:center;cursor:pointer;
+    transition:background .15s ease,color .15s ease;
+  }
+  .theme-switch button svg{width:15px;height:15px;display:block}
+  .theme-switch button:hover{color:var(--ink)}
+  .theme-switch button[aria-pressed="true"]{background:var(--surface);color:var(--accent);box-shadow:0 1px 3px rgba(58,42,28,.16)}
+
+  /* ---------- profile ---------- */
+  .profile{position:relative;text-align:center;padding:16px 20px 6px}
+  .avatar-wrap{position:relative;width:118px;margin:0 auto 16px}
+  .avatar-wrap::before{
+    content:"";position:absolute;inset:-9px;border-radius:50%;
+    background:conic-gradient(from 210deg, var(--gold), var(--accent), var(--gold-soft), var(--gold));
+    opacity:.75;filter:blur(7px);z-index:0;
+  }
+  .avatar{
+    position:relative;z-index:1;width:118px;height:118px;border-radius:50%;object-fit:cover;object-position:50% 40%;
+    background:var(--surface-2);border:3px solid var(--surface);
+    box-shadow:0 0 0 1px var(--line-strong), 0 18px 34px -20px rgba(58,42,28,.7);
+  }
+  .badge-live{
+    position:absolute;right:-6px;bottom:2px;z-index:2;
+    display:inline-flex;align-items:center;gap:5px;
+    font-size:.68rem;font-weight:750;color:var(--ink);
+    background:var(--surface);border:1px solid var(--line-strong);border-radius:999px;
+    padding:4px 9px;box-shadow:var(--shadow);
+  }
+  .badge-live .dot{width:6px;height:6px;border-radius:50%;background:var(--sage);box-shadow:0 0 0 3px color-mix(in srgb, var(--sage) 22%, transparent)}
+  h1{margin:0;font-size:1.42rem;line-height:1.3;letter-spacing:-0.04em;font-weight:850}
+  h1 .hl{
+    color:var(--accent-ink);padding:0 3px;border-radius:4px;
+    background:linear-gradient(transparent 62%, var(--accent-soft) 62%);
+  }
+  .handle{margin:3px 0 0;font-size:.86rem;font-weight:700;color:var(--accent-ink);letter-spacing:.01em}
+  .bio{margin:10px auto 0;max-width:32ch;font-size:.9rem;color:var(--muted);line-height:1.6}
+  .tags{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:14px 0 0;padding:0}
+  .tags li{
+    display:inline-flex;align-items:center;gap:5px;font-size:.72rem;font-weight:700;color:var(--muted);
+    background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 10px;
+  }
+  .tags li.gold{color:var(--accent-ink);background:var(--gold-soft);border-color:color-mix(in srgb, var(--gold) 34%, transparent)}
+
+  /* ---------- link rows ---------- */
+  .links{display:grid;gap:9px;margin:22px 0 0;padding:0;list-style:none}
+  .link-row{
+    display:flex;align-items:center;gap:12px;
+    background:var(--surface);border:1px solid var(--line);border-radius:16px;
+    padding:11px 13px;text-decoration:none;
+    box-shadow:var(--shadow);
+    transition:transform .14s ease,border-color .16s ease,box-shadow .16s ease,background .16s ease;
+  }
+  .link-row:hover{transform:translateY(-2px);border-color:var(--line-strong);box-shadow:var(--shadow-lg)}
+  .link-row:active{transform:translateY(0)}
+  .link-ico{
+    flex:none;width:40px;height:40px;border-radius:13px;display:grid;place-items:center;
+    font-size:1.15rem;line-height:1;
+    background:var(--surface-2);border:1px solid var(--line);
+  }
+  .link-txt{flex:1;min-width:0;display:flex;flex-direction:column}
+  .link-txt strong{font-size:.92rem;font-weight:780;letter-spacing:-.02em;line-height:1.35}
+  .link-txt em{font-style:normal;font-size:.75rem;color:var(--muted);line-height:1.45;margin-top:1px}
+  .link-row .chev{flex:none;color:var(--line-strong);font-size:1.1rem;line-height:1;transition:transform .16s ease,color .16s ease}
+  .link-row:hover .chev{color:var(--accent);transform:translateX(2px)}
+  .link-row.primary{background:linear-gradient(180deg,var(--accent-soft),var(--surface));border-color:color-mix(in srgb, var(--accent) 26%, transparent)}
+  .link-row.primary .link-ico{background:var(--surface);border-color:color-mix(in srgb, var(--accent) 22%, transparent)}
+  .link-row.primary .link-txt em{color:var(--accent-ink)}
+
+  /* ---------- picks ---------- */
+  .picks{margin-top:30px}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  h2{margin:0;font-size:1.14rem;letter-spacing:-0.035em;font-weight:840}
+  .date-chip{
+    font-size:.72rem;font-weight:750;color:var(--muted);white-space:nowrap;
+    background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px 10px;
+  }
+  .sec-sub{margin:4px 0 0;font-size:.78rem;color:var(--muted);width:100%}
+  .notice{
+    display:flex;gap:8px;align-items:flex-start;
+    margin:14px 0 0;padding:9px 12px;
+    font-size:.72rem;line-height:1.55;color:var(--muted);
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+  }
+  .notice span{flex:none;font-size:.78rem;line-height:1.35}
+  .prod-list{display:grid;gap:9px;margin:12px 0 0;padding:0;list-style:none}
+  .prod{
+    display:flex;align-items:center;gap:12px;
+    background:var(--surface);border:1px solid var(--line);border-radius:16px;
+    padding:12px 13px;text-decoration:none;box-shadow:var(--shadow);
+    transition:transform .14s ease,border-color .16s ease,box-shadow .16s ease;
+  }
+  .prod:hover{transform:translateY(-2px);border-color:var(--line-strong);box-shadow:var(--shadow-lg)}
+  .prod-thumb{
+    position:relative;flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+    font-size:1.3rem;line-height:1;background:var(--surface-2);border:1px solid var(--line);
+  }
+  .prod-rank{
+    position:absolute;left:-5px;top:-5px;
+    width:19px;height:19px;border-radius:50%;display:grid;place-items:center;
+    font-size:.64rem;font-weight:850;letter-spacing:0;
+    color:#fff9f2;background:var(--accent);box-shadow:0 2px 6px -3px rgba(58,42,28,.8);
+  }
+  [data-theme="dark"] .prod-rank{color:#241a12}
+  .prod-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+  .prod-name{
+    font-size:.86rem;font-weight:730;line-height:1.38;letter-spacing:-.02em;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  }
+  .prod-line{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .disc{font-size:.82rem;font-weight:850;color:var(--accent-ink);letter-spacing:-.01em}
+  .price{font-size:.88rem;font-weight:830;letter-spacing:-.02em}
+  .orig{font-size:.72rem;color:var(--muted);text-decoration:line-through}
+  .prod-foot{display:flex;align-items:center;gap:6px;font-size:.7rem;color:var(--muted)}
+  .tag{
+    display:inline-flex;align-items:center;font-size:.66rem;font-weight:800;letter-spacing:.01em;
+    color:var(--accent-ink);background:var(--accent-soft);border-radius:6px;padding:1px 6px;
+  }
+  .tag.hot{color:#8a5a10;background:var(--gold-soft)}
+  [data-theme="dark"] .tag.hot{color:var(--gold)}
+  .prod-go{
+    flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;
+    background:var(--surface-2);border:1px solid var(--line);color:var(--muted);
+    transition:background .16s ease,color .16s ease,border-color .16s ease,transform .16s ease;
+  }
+  .prod:hover .prod-go{background:var(--accent);border-color:var(--accent);color:#fff9f2;transform:translateX(1px)}
+  [data-theme="dark"] .prod:hover .prod-go{color:#241a12}
+  .prod-go svg{width:14px;height:14px;display:block}
+
+  /* skeleton */
+  .skel{height:70px;border-radius:16px;border:1px solid var(--line);background:var(--surface);position:relative;overflow:hidden}
+  .skel::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(90deg,transparent,color-mix(in srgb, var(--surface-2) 92%, transparent),transparent);
+    transform:translateX(-100%);animation:shimmer 1.3s ease-in-out infinite;
+  }
+  @keyframes shimmer{to{transform:translateX(100%)}}
+
+  .empty-pick{
+    display:none;padding:20px 16px;text-align:center;font-size:.8rem;color:var(--muted);
+    background:var(--surface);border:1px dashed var(--line-strong);border-radius:14px;
+  }
+
+  /* ---------- footer ---------- */
+  .site-foot{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);text-align:center}
+  .foot-brand{display:inline-flex;align-items:center;gap:8px;font-size:.84rem;font-weight:780;letter-spacing:-.02em}
+  .foot-brand img{width:26px;height:26px;border-radius:50%;object-fit:cover;border:1px solid var(--line-strong)}
+  .foot-note{margin:10px auto 0;max-width:40ch;font-size:.68rem;line-height:1.6;color:var(--muted)}
+  .foot-links{display:flex;justify-content:center;gap:14px;margin:12px 0 0;font-size:.72rem;font-weight:700}
+  .foot-links a{text-decoration:none;color:var(--muted);border-bottom:1px solid transparent}
+  .foot-links a:hover{color:var(--accent-ink);border-bottom-color:currentColor}
+  .copy{margin:12px 0 0;font-size:.66rem;color:var(--muted);opacity:.8}
+
+  @media (max-width:400px){
+    .page{padding:12px 14px 40px}
+    .avatar,.avatar-wrap{width:104px}
+    .avatar{height:104px}
+    h1{font-size:1.28rem}
+    .prod-thumb{width:42px;height:42px;font-size:1.2rem}
+    .prod-name{font-size:.82rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+  }
+</style>
+</head>
+<body>
+
+<main class="page">
+
+  <div class="topbar">
+    <span class="brand">
+      <img src="./assets/ddodam-avatar.png" width="26" height="26" alt="" aria-hidden="true">
+      장바구니 탐정 또담
+    </span>
+    <div class="theme-switch" role="group" aria-label="테마 선택">
+      <button type="button" data-theme-set="light" aria-pressed="false" title="라이트 모드">
+        <span class="sr-only">라이트</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+      </button>
+      <button type="button" data-theme-set="dark" aria-pressed="false" title="다크 모드">
+        <span class="sr-only">다크</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.4 8.4 0 1 0 20 14.2z"/></svg>
+      </button>
+      <button type="button" data-theme-set="system" aria-pressed="true" title="기기 설정 따르기">
+        <span class="sr-only">기기 설정</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="4.2" width="18.4" height="12.4" rx="2"/><path d="M8.5 20h7M12 16.6V20"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <section class="profile">
+    <div class="avatar-wrap">
+      <img class="avatar" src="./assets/ddodam-avatar.png" width="256" height="256" alt="장바구니 탐정 또담 프로필">
+      <span class="badge-live"><span class="dot" aria-hidden="true"></span>탐정 출동 중</span>
+    </div>
+    <h1>장바구니 탐정 <span class="hl">또담</span></h1>
+    <p class="handle">@pi_ddodam</p>
+    <p class="bio">장바구니에 또 담아버린 꿀템 &amp; 특가를 파헤치는 또담 탐정 🔍</p>
+    <ul class="tags">
+      <li class="gold">매일 07:10 추천템 새로 담기</li>
+      <li>가격·후기 직접 확인</li>
+    </ul>
+  </section>
+
+  <nav aria-label="또담 채널">
+    <ul class="links">
+      <li>
+        <a class="link-row primary" href="https://cshop.naver.com/ddosa_sensei" target="_blank" rel="noopener noreferrer">
+          <span class="link-ico" aria-hidden="true">🛍️</span>
+          <span class="link-txt">
+            <strong>네이버 크리에이터샵</strong>
+            <em>검증 꿀템 · 특가 모음</em>
+          </span>
+          <span class="chev" aria-hidden="true">›</span>
+        </a>
+      </li>
+      <li>
+        <a class="link-row" href="https://blog.naver.com/hollynluis" target="_blank" rel="noopener noreferrer">
+          <span class="link-ico" aria-hidden="true">📝</span>
+          <span class="link-txt">
+            <strong>또담 탐정 네이버 블로그</strong>
+            <em>쓰고 남긴 솔직 후기 · 꿀팁</em>
+          </span>
+          <span class="chev" aria-hidden="true">›</span>
+        </a>
+      </li>
+      <li>
+        <a class="link-row" href="https://www.threads.com/@pi_ddodam" target="_blank" rel="noopener noreferrer">
+          <span class="link-ico" aria-hidden="true">🧵</span>
+          <span class="link-txt">
+            <strong>스레드 @pi_ddodam</strong>
+            <em>탐정의 하루 · 실시간 꿀팁</em>
+          </span>
+          <span class="chev" aria-hidden="true">›</span>
+        </a>
+      </li>
+      <li>
+        <a class="link-row" href="https://www.instagram.com/pi_ddodam" target="_blank" rel="noopener noreferrer">
+          <span class="link-ico" aria-hidden="true">📸</span>
+          <span class="link-txt">
+            <strong>인스타그램 @pi_ddodam</strong>
+            <em>한눈에 보는 꿀템 사진</em>
+          </span>
+          <span class="chev" aria-hidden="true">›</span>
+        </a>
+      </li>
+      <li>
+        <a class="link-row" href="https://ugeniussss.github.io/ddosa-prompts/" target="_blank" rel="noopener noreferrer">
+          <span class="link-ico" aria-hidden="true">📚</span>
+          <span class="link-txt">
+            <strong>또담 무료 프롬프트 자료실</strong>
+            <em>바로 복사해서 쓰는 실전 프롬프트 12개</em>
+          </span>
+          <span class="chev" aria-hidden="true">›</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <section class="picks" aria-labelledby="picks-title">
+    <div class="sec-head">
+      <h2 id="picks-title">🔥 오늘의 또담 추천템</h2>
+      <span class="date-chip" id="updated-chip">기준일 불러오는 중</span>
+      <p class="sec-sub">골드박스가 열리는 아침 7시, 직접 확인한 특가만 다시 담아요.</p>
+    </div>
+
+    <p class="notice">
+      <span aria-hidden="true">ℹ️</span>
+      <span id="notice-text">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+    </p>
+
+    <ul class="prod-list" id="product-list" aria-busy="true">
+      <li class="skel" aria-hidden="true"></li>
+      <li class="skel" aria-hidden="true"></li>
+      <li class="skel" aria-hidden="true"></li>
+      <li class="skel" aria-hidden="true"></li>
+      <li class="skel" aria-hidden="true"></li>
+      <li class="skel" aria-hidden="true"></li>
+    </ul>
+    <p class="empty-pick" id="empty-pick">오늘의 추천템을 정리하고 있어요. 잠시 뒤 다시 확인해 주세요 🔍</p>
+  </section>
+
+  <footer class="site-foot">
+    <span class="foot-brand">
+      <img src="./assets/ddodam-avatar.png" width="26" height="26" alt="" aria-hidden="true">
+      장바구니 탐정 또담
+    </span>
+    <p class="foot-note">이 페이지의 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·할인율은 확인 시점 기준이며 판매처 사정에 따라 달라질 수 있어요.</p>
+    <p class="foot-links">
+      <a href="https://www.threads.com/@pi_ddodam" target="_blank" rel="noopener noreferrer">스레드</a>
+      <a href="https://www.instagram.com/pi_ddodam" target="_blank" rel="noopener noreferrer">인스타그램</a>
+      <a href="https://blog.naver.com/hollynluis" target="_blank" rel="noopener noreferrer">블로그</a>
+    </p>
+    <p class="copy">© 2026 장바구니 탐정 또담</p>
+  </footer>
+
+</main>
+
+<script type="application/json" id="fallback-data">
+{
+    "updated_at": "2026-11-30",
+    "notice": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+    "products": [
+    {
+        "rank": 1,
+        "emoji": "🧴",
+        "name": "티스 딥 오프 클렌징 오일 280ml 2개",
+        "price": 16740,
+        "original_price": 36000,
+        "discount": 53,
+        "reviews": 63595,
+        "badge": "골드박스",
+        "url": "https://link.coupang.com/a/i5mtFI5ngG"
+      },
+    {
+        "rank": 2,
+        "emoji": "🔥",
+        "name": "곰표한일 EMF 카본 탄소매트 미니싱글",
+        "price": 42900,
+        "original_price": 85780,
+        "discount": 50,
+        "reviews": 15854,
+        "badge": "골드박스",
+        "url": "https://link.coupang.com/a/i5muppMZAi"
+      },
+    {
+        "rank": 3,
+        "emoji": "🍳",
+        "name": "쿠첸 슬림 인덕션 1구 CEO-F160",
+        "price": 65520,
+        "original_price": 139000,
+        "discount": 53,
+        "reviews": 2364,
+        "badge": "골드박스",
+        "url": "https://link.coupang.com/a/i5mwYTnDdQ"
+      },
+    {
+        "rank": 4,
+        "emoji": "💄",
+        "name": "라네즈 립 슬리핑 마스크 베리 20g + 미니 세트",
+        "price": 13900,
+        "original_price": 22000,
+        "discount": 37,
+        "reviews": 1087,
+        "badge": "골드박스",
+        "url": "https://link.coupang.com/a/i5mxFi6Gia"
+      },
+    {
+        "rank": 5,
+        "emoji": "✨",
+        "name": "에이지투웨니스 에센스 커버 팩트 21호",
+        "price": 30630,
+        "original_price": 45000,
+        "discount": 32,
+        "reviews": 37937,
+        "badge": "인기특가",
+        "url": "https://link.coupang.com/a/i5mBc13lSu"
+      },
+    {
+        "rank": 6,
+        "emoji": "🍊",
+        "name": "코스알엑스 더 비타민씨 13 세럼 20ml",
+        "price": 14300,
+        "original_price": 18000,
+        "discount": 21,
+        "reviews": 3680,
+        "badge": "골드박스",
+        "url": "https://link.coupang.com/a/i5mPux0pa0"
+    }
+    ]
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- theme ---------- */
+  var THEME_KEY = "ddodam-theme";
+  var mql = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+
+  function savedTheme() {
+    try { return localStorage.getItem(THEME_KEY) || "system"; } catch (e) { return "system"; }
+  }
+  function applyTheme(mode) {
+    var dark = mode === "dark" || (mode === "system" && mql && mql.matches);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", dark ? "#191512" : "#faf5ec");
+    var btns = document.querySelectorAll("[data-theme-set]");
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].setAttribute("aria-pressed", btns[i].getAttribute("data-theme-set") === mode ? "true" : "false");
+    }
+  }
+  function setTheme(mode) {
+    try { localStorage.setItem(THEME_KEY, mode); } catch (e) {}
+    applyTheme(mode);
+  }
+  var themeBtns = document.querySelectorAll("[data-theme-set]");
+  for (var t = 0; t < themeBtns.length; t++) {
+    themeBtns[t].addEventListener("click", function () { setTheme(this.getAttribute("data-theme-set")); });
+  }
+  applyTheme(savedTheme());
+  if (mql && mql.addEventListener) {
+    mql.addEventListener("change", function () { if (savedTheme() === "system") applyTheme("system"); });
+  }
+
+  /* ---------- helpers ---------- */
+  function won(n) {
+    var v = Number(n);
+    if (!isFinite(v) || v <= 0) return "";
+    return v.toLocaleString("ko-KR") + "원";
+  }
+  function num(n) {
+    var v = Number(n);
+    return isFinite(v) && v > 0 ? v.toLocaleString("ko-KR") : "";
+  }
+  function safeText(node, text) { node.textContent = text == null ? "" : String(text); }
+
+  function isProduct(p) {
+    return p && typeof p.name === "string" && p.name.trim() &&
+      typeof p.url === "string" && /^https:\/\/link\.coupang\.com\/a\//.test(p.url);
+  }
+
+  var ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
+
+  function productCard(p, idx) {
+    var li = document.createElement("li");
+
+    var a = document.createElement("a");
+    a.className = "prod";
+    a.href = p.url;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer sponsored";
+
+    var thumb = document.createElement("span");
+    thumb.className = "prod-thumb";
+    thumb.setAttribute("aria-hidden", "true");
+    var rank = document.createElement("span");
+    rank.className = "prod-rank";
+    safeText(rank, p.rank || idx + 1);
+    thumb.appendChild(document.createTextNode(p.emoji || "🛒"));
+    thumb.appendChild(rank);
+
+    var main = document.createElement("span");
+    main.className = "prod-main";
+
+    var name = document.createElement("span");
+    name.className = "prod-name";
+    safeText(name, p.name);
+
+    var line = document.createElement("span");
+    line.className = "prod-line";
+    if (p.discount) {
+      var disc = document.createElement("span");
+      disc.className = "disc";
+      safeText(disc, p.discount + "%");
+      line.appendChild(disc);
+    }
+    var price = document.createElement("span");
+    price.className = "price";
+    safeText(price, won(p.price));
+    line.appendChild(price);
+    if (p.original_price && Number(p.original_price) > Number(p.price)) {
+      var orig = document.createElement("span");
+      orig.className = "orig";
+      safeText(orig, won(p.original_price));
+      line.appendChild(orig);
+    }
+
+    var foot = document.createElement("span");
+    foot.className = "prod-foot";
+    if (p.badge) {
+      var tag = document.createElement("span");
+      tag.className = "tag" + (String(p.badge).indexOf("골드") === -1 ? " hot" : "");
+      safeText(tag, p.badge);
+      foot.appendChild(tag);
+    }
+    if (p.reviews) {
+      var rv = document.createElement("span");
+      safeText(rv, "리뷰 " + num(p.reviews));
+      foot.appendChild(rv);
+    }
+
+    main.appendChild(name);
+    main.appendChild(line);
+    main.appendChild(foot);
+
+    var go = document.createElement("span");
+    go.className = "prod-go";
+    go.setAttribute("aria-hidden", "true");
+    go.innerHTML = ARROW;
+
+    a.appendChild(thumb);
+    a.appendChild(main);
+    a.appendChild(go);
+    a.setAttribute("aria-label", p.name + " — 쿠팡에서 보기 (새 창)");
+    li.appendChild(a);
+    return li;
+  }
+
+  function formatDate(v) {
+    if (!v) return "";
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(v));
+    if (m) return m[1] + "." + m[2] + "." + m[3];
+    return String(v);
+  }
+
+  function render(data) {
+    var list = document.getElementById("product-list");
+    var chip = document.getElementById("updated-chip");
+    var empty = document.getElementById("empty-pick");
+    var noticeText = document.getElementById("notice-text");
+
+    if (noticeText && data && data.notice) safeText(noticeText, data.notice);
+
+    var items = (data && Array.isArray(data.products) ? data.products : []).filter(isProduct);
+    list.innerHTML = "";
+
+    if (!items.length) {
+      list.hidden = true;
+      list.setAttribute("aria-busy", "false");
+      empty.style.display = "block";
+      if (chip) safeText(chip, "준비 중");
+      return;
+    }
+
+    list.hidden = false;
+    empty.style.display = "none";
+    for (var i = 0; i < items.length; i++) list.appendChild(productCard(items[i], i));
+    list.setAttribute("aria-busy", "false");
+
+    var d = formatDate(data.updated_at);
+    if (chip) safeText(chip, d ? d + " 기준" : "오늘의 특가");
+  }
+
+  function readFallback() {
+    var node = document.getElementById("fallback-data");
+    if (!node) return null;
+    try { return JSON.parse(node.textContent); } catch (e) { return null; }
+  }
+
+  /* products.json is the single source of truth; the inline copy above is only a
+     fallback for the rare case the file cannot be fetched. */
+  function load() {
+    var fallback = readFallback();
+    var done = false;
+    function useFallback() {
+      if (done) return;
+      done = true;
+      if (fallback) render(fallback);
+      else render(null);
+    }
+    if (!window.fetch) { useFallback(); return; }
+    var timer = setTimeout(useFallback, 3500);
+    fetch("./products.json", { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (data) {
+        if (done) return;
+        done = true; clearTimeout(timer); render(data);
+      })
+      .catch(function () { clearTimeout(timer); useFallback(); });
+  }
+
+  load();
+})();
+</script>
+</body>
+</html>

@@ -1,1 +1,67 @@
-# ugeniussss.github.io-pi-ddodam-
+# 장바구니 탐정 또담 · 프로필 링크 페이지
+
+`@pi_ddodam` 의 링크인바이오(리틀리 대체) 정적 페이지입니다. 빌드 도구 없이 GitHub Pages 로 바로 서빙됩니다.
+
+- 라이브: `https://ugeniussss.github.io/ugeniussss.github.io-pi-ddodam-/`
+- 구성: `index.html` (디자인·렌더링) · `products.json` (오늘의 추천템 데이터) · `assets/` (프로필·아바타·파비콘) · `update_products.py` (데이터 갱신 스크립트)
+
+## 매일 아침 추천템 갱신 (07:10 골드박스 리셋 직후)
+
+1. 오늘 노출할 상품 6종을 `new_products.json` 으로 정리합니다.
+
+   ```json
+   {
+     "updated_at": "2026-12-01",
+     "products": [
+       {
+         "rank": 1,
+         "emoji": "🧴",
+         "name": "상품명 그대로",
+         "price": 16740,
+         "original_price": 36000,
+         "discount": 53,
+         "reviews": 63595,
+         "badge": "골드박스",
+         "url": "https://link.coupang.com/a/xxxxxxx"
+       }
+     ]
+   }
+   ```
+
+   - 필수: `name`, `url` (쿠팡 파트너스 단축 링크 `https://link.coupang.com/a/…`)
+   - 선택: `price`, `original_price`, `discount`, `reviews`, `badge`(골드박스/인기특가), `emoji`, `rank`
+   - `discount` 를 비우면 `original_price` 와 `price` 로 자동 계산합니다.
+   - 가격은 반드시 **비로그인 일반판매가** 기준으로 적습니다(계정 쿠폰가 금지 — 리틀리 시절 겪은 왜곡 주의).
+
+2. 검증 후 반영합니다.
+
+   ```bash
+   python3 update_products.py --check --input new_products.json   # 검증만
+   python3 update_products.py --input new_products.json           # products.json + index.html 비상용 사본 갱신
+   git add products.json index.html && git commit -m "chore: 오늘의 또담 추천템 갱신 (YYYY-MM-DD)" && git push
+   ```
+
+   `--date` 로 기준일을 직접 지정할 수 있고, 생략하면 한국 시간 오늘 날짜가 들어갑니다.
+   상품은 1~12건까지 허용하며, 단축 링크 중복은 거부됩니다.
+
+3. 페이지는 `products.json` 을 `cache:no-store` 로 fetch 하므로 Pages 빌드(수십 초~1분) 후 바로 새 카드가 보입니다. fetch 실패 시를 대비해 `index.html` 안 `#fallback-data` 블록에 같은 데이터가 사본으로 들어가고, 스크립트가 항상 이 사본도 함께 맞춥니다.
+
+## 구조 메모
+
+- `products.json` 이 유일한 원본입니다. 상품을 손으로 고칠 때는 `index.html` 의 `#fallback-data` 까지 같이 바꾸거나, `update_products.py --check` 로 먼저 검증하세요.
+- 공정위 문구는 `index.html` 의 `.notice`(추천템 상단)와 푸터에 고정으로 들어 있습니다. `products.json` 의 `notice` 값은 상단 문구를 덮어쓰는 용도입니다.
+- 모든 상품 링크에 `rel="noopener noreferrer sponsored"` 가 붙습니다.
+- 개인정보(실명·연락처·이메일·주소)는 넣지 않습니다. 소개·채널 링크만 둡니다.
+
+## 저장소 이름을 `pi-ddodam` 으로 바꾸면
+
+Pages 주소가 `https://ugeniussss.github.io/pi-ddodam/` 로 짧아집니다. 그때 `index.html` 의 절대 URL 4곳(canonical, og:url, og:image, twitter:image)을 바꿉니다.
+
+```bash
+sed -i 's#ugeniussss.github.io/ugeniussss.github.io-pi-ddodam-#ugeniussss.github.io/pi-ddodam#g' index.html
+```
+
+## 배포
+
+Settings → Pages → Source: *Deploy from a branch*, Branch: `main` / `/ (root)`.
+`.nojekyll` 이 있어 Jekyll 처리를 건너뜁니다.
