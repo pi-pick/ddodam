@@ -2,7 +2,7 @@
 
 `@pi_ddodam` 의 링크인바이오(리틀리 대체) 정적 페이지입니다. 빌드 도구 없이 GitHub Pages 로 바로 서빙됩니다.
 
-- 라이브: `https://ugeniussss.github.io/ddodam/` (저장소 `ugeniussss/ddodam`)
+- 라이브: `https://pi-pick.github.io/ddodam/` (저장소 `pi-pick/ddodam`)
 - 구성: `index.html` (디자인·렌더링) · `products.json` (오늘의 추천템 데이터) · `assets/` (프로필·아바타·파비콘·제품 썸네일) · `update_products.py` (데이터 갱신 스크립트)
 
 ## 제품 사진 썸네일 (`assets/thumb-N.jpg`)
@@ -64,10 +64,10 @@
 
 ## 주소 메모
 
-2026-12-01 저장소 이름을 `ddodam` 으로 바꾸면서 라이브 주소가 `https://ugeniussss.github.io/ddodam/` 입니다. `index.html` 의 절대 URL 4곳(canonical, og:url, og:image, twitter:image)과 '또담 무료 프롬프트 자료실' 버튼(`https://ugeniussss.github.io/ddodam-prompts/`)이 이 주소를 씁니다. 저장소 이름을 또 바꾸면 같은 5곳을 함께 고칩니다.
+2026-12-01 저장소 이름을 `ddodam` 으로 바꾸면서 라이브 주소가 `https://pi-pick.github.io/ddodam/` 입니다. `index.html` 의 절대 URL 4곳(canonical, og:url, og:image, twitter:image)과 '또담 무료 프롬프트 자료실' 버튼(`https://pi-pick.github.io/ddodam-prompts/`)이 이 주소를 씁니다. 저장소 이름을 또 바꾸면 같은 5곳을 함께 고칩니다.
 
 ```bash
-sed -i 's#ugeniussss.github.io/ddodam/#ugeniussss.github.io/<새이름>/#g' index.html
+sed -i 's#pi-pick.github.io/ddodam/#pi-pick.github.io/<새이름>/#g' index.html
 ```
 
 ## 배포
