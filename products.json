@@ -11,7 +11,8 @@
       "discount": 53,
       "reviews": 63595,
       "badge": "골드박스",
-      "url": "https://link.coupang.com/a/i5mtFI5ngG"
+      "url": "https://link.coupang.com/a/i5mtFI5ngG",
+      "image": "assets/thumb-1.jpg"
     },
     {
       "rank": 2,
@@ -22,7 +23,8 @@
       "discount": 50,
       "reviews": 15854,
       "badge": "골드박스",
-      "url": "https://link.coupang.com/a/i5muppMZAi"
+      "url": "https://link.coupang.com/a/i5muppMZAi",
+      "image": "assets/thumb-2.jpg"
     },
     {
       "rank": 3,
@@ -33,7 +35,8 @@
       "discount": 53,
       "reviews": 2364,
       "badge": "골드박스",
-      "url": "https://link.coupang.com/a/i5mwYTnDdQ"
+      "url": "https://link.coupang.com/a/i5mwYTnDdQ",
+      "image": "assets/thumb-3.jpg"
     },
     {
       "rank": 4,
@@ -44,7 +47,8 @@
       "discount": 37,
       "reviews": 1087,
       "badge": "골드박스",
-      "url": "https://link.coupang.com/a/i5mxFi6Gia"
+      "url": "https://link.coupang.com/a/i5mxFi6Gia",
+      "image": "assets/thumb-4.jpg"
     },
     {
       "rank": 5,
@@ -55,7 +59,8 @@
       "discount": 32,
       "reviews": 37937,
       "badge": "인기특가",
-      "url": "https://link.coupang.com/a/i5mBc13lSu"
+      "url": "https://link.coupang.com/a/i5mBc13lSu",
+      "image": "assets/thumb-5.jpg"
     },
     {
       "rank": 6,
@@ -66,7 +71,8 @@
       "discount": 21,
       "reviews": 3680,
       "badge": "골드박스",
-      "url": "https://link.coupang.com/a/i5mPux0pa0"
+      "url": "https://link.coupang.com/a/i5mPux0pa0",
+      "image": "assets/thumb-6.jpg"
     }
   ]
 }

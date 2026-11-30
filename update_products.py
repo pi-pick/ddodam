@@ -18,10 +18,12 @@ index.html 은 `products.json` 을 fetch 해서 카드를 그립니다. 이 스�
 상품 한 건의 형식
     {"rank": 1, "emoji": "🧴", "name": "상품명", "price": 16740,
      "original_price": 36000, "discount": 53, "reviews": 63595,
-     "badge": "골드박스", "url": "https://link.coupang.com/a/xxxx"}
+     "badge": "골드박스", "url": "https://link.coupang.com/a/xxxx",
+     "image": "assets/thumb-1.jpg"}
 
 필수: name, url(쿠팡 파트너스 단축 링크)
-선택: price(원, 숫자), original_price, discount(%), reviews, badge, emoji, rank
+선택: price(원, 숫자), original_price, discount(%), reviews, badge, emoji, rank,
+      image(사이트 안의 로컬 썸네일 경로, 예: assets/thumb-1.jpg — 없으면 이모지로 표시)
 """
 from __future__ import annotations
 
@@ -41,6 +43,7 @@ NOTICE = (
     "이에 따른 일정액의 수수료를 제공받습니다."
 )
 URL_RE = re.compile(r"^https://link\.coupang\.com/a/[A-Za-z0-9]+$")
+IMAGE_RE = re.compile(r"^(?:\./)?assets/[A-Za-z0-9._-]+\.(?:jpg|jpeg|png|webp)$", re.I)
 KST = timezone(timedelta(hours=9))
 FALLBACK_RE = re.compile(
     r'(<script type="application/json" id="fallback-data">)(.*?)(</script>)',
@@ -110,6 +113,14 @@ def normalize(payload: dict, date: str | None) -> dict:
                 return None
             return n or None
 
+        image = str(p.get("image") or "").strip()
+        if image and not IMAGE_RE.match(image):
+            errors.append(
+                f"{where}: image 는 사이트 안의 로컬 경로여야 합니다 "
+                f"(예: assets/thumb-1.jpg) — {image}"
+            )
+            image = ""
+
         price = as_int("price")
         original = as_int("original_price")
         discount = as_int("discount")
@@ -131,6 +142,10 @@ def normalize(payload: dict, date: str | None) -> dict:
             "badge": str(p.get("badge") or "").strip(),
             "url": url,
         }
+        if image:
+            item["image"] = image
+            if not (HERE / image.replace("./", "")).is_file():
+                print(f"[WARN] {where}: 이미지 파일이 아직 없습니다 — {image}")
         out.append(item)
 
     if errors:
@@ -190,7 +205,8 @@ def main() -> int:
         print(f"[OK] {src.name}: 상품 {len(data['products'])}건, 기준일 {data['updated_at']}")
         for p in data["products"]:
             price = f"{p['price']:,}원" if p["price"] else "가격 미입력"
-            print(f"  {p['rank']}. {p['emoji']} {p['name']} — {p['discount'] or '-'}% {price} {p['url']}")
+            thumb = p.get("image") or "이모지"
+            print(f"  {p['rank']}. {p['emoji']} {p['name']} — {p['discount'] or '-'}% {price} [{thumb}] {p['url']}")
         return 0
 
     PRODUCTS.write_text(dump(data), encoding="utf-8")

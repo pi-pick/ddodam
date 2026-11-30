@@ -3,7 +3,13 @@
 `@pi_ddodam` 의 링크인바이오(리틀리 대체) 정적 페이지입니다. 빌드 도구 없이 GitHub Pages 로 바로 서빙됩니다.
 
 - 라이브: `https://ugeniussss.github.io/ugeniussss.github.io-pi-ddodam-/`
-- 구성: `index.html` (디자인·렌더링) · `products.json` (오늘의 추천템 데이터) · `assets/` (프로필·아바타·파비콘) · `update_products.py` (데이터 갱신 스크립트)
+- 구성: `index.html` (디자인·렌더링) · `products.json` (오늘의 추천템 데이터) · `assets/` (프로필·아바타·파비콘·제품 썸네일) · `update_products.py` (데이터 갱신 스크립트)
+
+## 제품 사진 썸네일 (`assets/thumb-N.jpg`)
+
+- 추천템 카드 왼쪽 아이콘은 `image` 가 있으면 제품 사진, 없으면 `emoji` 입니다. 사진은 300×300 JPEG 로 `assets/thumb-1.jpg` ~ `thumb-6.jpg` 에 둡니다.
+- 사진은 쿠팡 상품 페이지의 대표 이미지를 받아 흰 배경에 합성·정사각 크롭·리사이즈해 저장합니다(외부 URL 직접 링크 금지).
+- **상품을 새로 담을 때**: `thumb-N.jpg` 는 슬롯이 아니라 그 상품의 사진입니다. 새 상품에는 새 사진을 넣거나(같은 파일명으로 교체) `image` 를 아예 빼서 이모지로 표시하세요. 사진과 상품이 어긋나면 안 됩니다.
 
 ## 매일 아침 추천템 갱신 (07:10 골드박스 리셋 직후)
 
@@ -29,7 +35,8 @@
    ```
 
    - 필수: `name`, `url` (쿠팡 파트너스 단축 링크 `https://link.coupang.com/a/…`)
-   - 선택: `price`, `original_price`, `discount`, `reviews`, `badge`(골드박스/인기특가), `emoji`, `rank`
+   - 선택: `price`, `original_price`, `discount`, `reviews`, `badge`(골드박스/인기특가), `emoji`, `rank`, `image`
+   - `image` 는 사이트 안의 로컬 썸네일 경로(`assets/thumb-1.jpg` 등)만 받습니다. 외부 URL 은 검증에서 거부됩니다(쿠팡 CDN 핫링크 차단 방지). `image` 가 없거나 파일을 못 읽으면 카드는 자동으로 `emoji` 로 돌아갑니다.
    - `discount` 를 비우면 `original_price` 와 `price` 로 자동 계산합니다.
    - 가격은 반드시 **비로그인 일반판매가** 기준으로 적습니다(계정 쿠폰가 금지 — 리틀리 시절 겪은 왜곡 주의).
 
