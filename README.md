@@ -2,7 +2,7 @@
 
 `@pi_ddodam` 의 링크인바이오(리틀리 대체) 정적 페이지입니다. 빌드 도구 없이 GitHub Pages 로 바로 서빙됩니다.
 
-- 라이브: `https://ugeniussss.github.io/ugeniussss.github.io-pi-ddodam-/`
+- 라이브: `https://ugeniussss.github.io/ddodam/` (저장소 `ugeniussss/ddodam`)
 - 구성: `index.html` (디자인·렌더링) · `products.json` (오늘의 추천템 데이터) · `assets/` (프로필·아바타·파비콘·제품 썸네일) · `update_products.py` (데이터 갱신 스크립트)
 
 ## 제품 사진 썸네일 (`assets/thumb-N.jpg`)
@@ -62,12 +62,12 @@
 - 모든 상품 링크에 `rel="noopener noreferrer sponsored"` 가 붙습니다.
 - 개인정보(실명·연락처·주소)는 넣지 않습니다. 예외는 유진 님이 직접 지정한 비즈니스 문의용 메일 주소(`ws01corp@gmail.com`) 하나뿐입니다.
 
-## 저장소 이름을 `pi-ddodam` 으로 바꾸면
+## 주소 메모
 
-Pages 주소가 `https://ugeniussss.github.io/pi-ddodam/` 로 짧아집니다. 그때 `index.html` 의 절대 URL 4곳(canonical, og:url, og:image, twitter:image)을 바꿉니다.
+2026-12-01 저장소 이름을 `ddodam` 으로 바꾸면서 라이브 주소가 `https://ugeniussss.github.io/ddodam/` 입니다. `index.html` 의 절대 URL 4곳(canonical, og:url, og:image, twitter:image)과 '또담 무료 프롬프트 자료실' 버튼(`https://ugeniussss.github.io/ddodam-prompts/`)이 이 주소를 씁니다. 저장소 이름을 또 바꾸면 같은 5곳을 함께 고칩니다.
 
 ```bash
-sed -i 's#ugeniussss.github.io/ugeniussss.github.io-pi-ddodam-#ugeniussss.github.io/pi-ddodam#g' index.html
+sed -i 's#ugeniussss.github.io/ddodam/#ugeniussss.github.io/<새이름>/#g' index.html
 ```
 
 ## 배포
