@@ -74,3 +74,21 @@ sed -i 's#pi-pick.github.io/ddodam/#pi-pick.github.io/<새이름>/#g' index.html
 
 Settings → Pages → Source: *Deploy from a branch*, Branch: `main` / `/ (root)`.
 `.nojekyll` 이 있어 Jekyll 처리를 건너뜁니다.
+
+
+## 🔍 스레드 수사 기록 (파트너스 타래 카드)
+
+골드박스 "오늘의 또담 추천템"(`products.json`, 매일 07시 갱신)과 별개로, 스레드 파트너스 타래 1개 = 카드 1장을 `data/threads.json`에 쌓습니다. 페이지에서는 골드박스 목록 아래 "🔍 스레드 수사 기록" 섹션에 최근 14일 치만 보이고, 카드마다 `https://pi-pick.github.io/ddodam/#<id>` 주소로 바로 갈 수 있습니다. 섹션 맨 위 공정위 문구는 `products.json`의 `notice`(페이지 상단 문구)를 그대로 씁니다.
+
+발행 순서 (반드시 이 순서대로)
+1. 1~4번 글 원고 확정
+2. 타래 주제와 직접 이어지는 상품 1~3개 선택 (골드박스 상품이 아니어도 됨, 건강기능식품·의료기기 제외)
+3. 상품 페이지에서 일반판매가·평점·리뷰 수를 실측하고 확인 시각 기록
+4. 쿠팡 파트너스 단축 링크 생성
+5. `python3 threads_tool.py add --input card.json` → `data/threads.json` 맨 앞에 추가 → 커밋
+6. 페이지에서 카드가 보이는지, 링크가 열리는지 확인 (확인 전에는 다음 단계 금지)
+7. 1~4번 글 발행 → 5번 클릭 유도글 발행 (쿠팡 링크 금지, 카드 주소 `pi-pick.github.io/ddodam/#<id>`는 가능, 1~3문장, 카드 제목과 같은 이름)
+
+카드 형식과 명령어는 `threads_tool.py` 맨 위 설명을 보세요.
+- `check`: 전체 검증 / `archive`: 14일 지난 카드를 `data/threads-archive.json`으로 이동
+- `stale`: 7일 지나 다시 실측할 상품 목록 / `update`: 재실측 가격·평점·리뷰·품절(`--soldout`) 반영
