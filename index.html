@@ -679,14 +679,26 @@
   }
 
   /* products.json is the single source of truth; the inline copy is only a fallback. */
+  /* After the deals list renders (it pushes the page down), re-align to the #t-… card once.
+     Does nothing if the card isn't rendered yet; deliberately does NOT call focusHash()
+     so a missing card never opens the archive. */
+  function afterDeals() {
+    var h = decodeURIComponent((location.hash || "").slice(1));
+    if (!/^t-\d{8}-\d+$/.test(h)) return;
+    var n = document.getElementById(h);
+    if (n) n.scrollIntoView({ block: "start" });
+  }
+  /* The web font swapping in can also shift the layout slightly; re-align once more when it settles. */
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(afterDeals);
+
   function load() {
     var fallback = readFallback(), done = false;
-    function useFallback() { if (done) return; done = true; render(fallback); }
+    function useFallback() { if (done) return; done = true; render(fallback); afterDeals(); }
     if (!window.fetch) { useFallback(); return; }
     var timer = setTimeout(useFallback, 3500);
     fetch("./products.json", { cache: "no-store" })
       .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-      .then(function (data) { if (done) return; done = true; clearTimeout(timer); render(data); })
+      .then(function (data) { if (done) return; done = true; clearTimeout(timer); render(data); afterDeals(); })
       .catch(function () { clearTimeout(timer); useFallback(); });
   }
   load();
@@ -780,8 +792,10 @@
       list.innerHTML = ""; list.setAttribute("aria-busy", "false");
       recent.forEach(function (c) { list.appendChild(threadCard(c, today - dateVal(c.date) < DAY)); });
       if (recent.length) { sec.hidden = false; setText("threads-chip", "최근 14일 · " + recent.length + "건"); }
-      document.getElementById("archive-wrap").hidden = false;
-      if (older > 0) document.getElementById("archive-btn").dataset.extra = "1";
+      var wrap = document.getElementById("archive-wrap");
+      getJSON("./data/threads-archive.json")
+        .then(function (a) { if (older > 0 || asCards(a).length) wrap.hidden = false; })
+        .catch(function () { if (older > 0) wrap.hidden = false; });
       if (!recent.length && /^#t-/.test(location.hash)) sec.hidden = false;
       focusHash();
     }).catch(function () { list.setAttribute("aria-busy", "false"); });
