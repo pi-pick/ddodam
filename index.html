@@ -2,413 +2,381 @@
 <html lang="ko" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>장바구니 탐정 또담 | @pi_ddodam</title>
-<meta name="description" content="장바구니에 또 담아버린 꿀템 &amp; 특가를 파헤치는 또담 탐정 🔍 매일 아침 새로 담는 오늘의 추천템과 크리에이터샵·블로그·스레드·인스타그램 링크를 한곳에 모았어요.">
-<meta name="theme-color" content="#faf5ec">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>장바구니 탐정 또담 | 오늘의 특가 · 판정 리뷰 @pi_ddodam</title>
+<meta name="description" content="사기 전에, 탐정견 둘이 먼저 써보고 판정합니다. 매일 아침 07:10 새로 담는 오늘의 특가와 또담의 판정 리뷰·블로그·스레드·인스타그램을 한곳에서.">
+<meta name="theme-color" content="#fbf6ee">
 <link rel="canonical" href="https://pi-pick.github.io/ddodam/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="장바구니 탐정 또담 | @pi_ddodam">
+<meta property="og:title" content="장바구니 탐정 또담 | 오늘의 특가 · 판정 리뷰">
 <meta property="og:site_name" content="장바구니 탐정 또담">
-<meta property="og:description" content="오늘의 꿀템·특가를 또 담아왔어요. 매일 아침 새로 담는 추천템과 또담의 모든 채널을 한곳에서.">
+<meta property="og:description" content="사기 전에, 탐정견 둘이 먼저 써보고 판정합니다. 매일 아침 새로 담는 오늘의 특가를 확인하세요.">
 <meta property="og:url" content="https://pi-pick.github.io/ddodam/">
 <meta property="og:image" content="https://pi-pick.github.io/ddodam/assets/ddodam-profile.png">
-<meta property="og:image:alt" content="탐정 모자를 쓰고 돋보기를 든 검은 강아지와 빨간 리본을 단 친구 — 장바구니 탐정 또담 캐릭터">
+<meta property="og:image:alt" content="탐정 모자를 쓰고 돋보기를 든 또또 반장과 빨간 나비넥타이의 담이 형사 — 장바구니 탐정 또담">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://pi-pick.github.io/ddodam/assets/ddodam-profile.png">
 <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
   :root{
-    --bg:#faf5ec;
-    --surface:#fffdf8;
-    --surface-2:#f3ead9;
-    --surface-3:#efe3cf;
-    --ink:#2b2622;
-    --muted:#6f6559;
-    --line:#e6d9c4;
-    --line-strong:#d6c5a9;
-    --accent:#c2622f;
-    --accent-ink:#a44f22;
-    --accent-soft:#f8e7d9;
-    --gold:#d9a441;
-    --gold-soft:#fbefd4;
-    --sage:#6f8a63;
-    --shadow:0 1px 2px rgba(58,42,28,.05), 0 12px 32px -18px rgba(58,42,28,.28);
-    --shadow-lg:0 2px 6px rgba(58,42,28,.07), 0 26px 54px -30px rgba(58,42,28,.45);
-    --glow:rgba(226,196,150,.55);
-    --radius:20px;
+    --bg:#fbf6ee; --bg-2:#f5ecdf;
+    --surface:#ffffff; --surface-2:#f7f0e5; --surface-3:#efe4d3;
+    --ink:#231b15; --ink-2:#4a3d33; --muted:#857767;
+    --line:#ece1d1; --line-strong:#dccbb2;
+    --brand:#ef5a3c; --brand-ink:#d8442a; --brand-soft:#fde8e1; --brand-glow:rgba(239,90,60,.28);
+    --gold:#f2b230; --gold-soft:#fff3d6;
+    --mint:#2f9e78; --mint-soft:#dff4ec;
+    --pink:#f7c9c2; --butter:#f8dc9c;
+    --shadow-sm:0 1px 2px rgba(48,30,16,.06);
+    --shadow:0 1px 2px rgba(48,30,16,.05),0 10px 28px -14px rgba(48,30,16,.22);
+    --shadow-lg:0 2px 6px rgba(48,30,16,.06),0 24px 48px -24px rgba(48,30,16,.38);
+    --r-sm:12px; --r:18px; --r-lg:26px;
+    --ease:cubic-bezier(.2,.8,.2,1);
   }
   [data-theme="dark"]{
-    --bg:#191512;
-    --surface:#231d19;
-    --surface-2:#2c2420;
-    --surface-3:#332a24;
-    --ink:#f4ebe0;
-    --muted:#b3a696;
-    --line:#3a2f28;
-    --line-strong:#4a3c32;
-    --accent:#e58d58;
-    --accent-ink:#f0a377;
-    --accent-soft:#3a2619;
-    --gold:#e0b45a;
-    --gold-soft:#3a2f18;
-    --sage:#9dba8e;
-    --shadow:0 1px 2px rgba(0,0,0,.4), 0 14px 34px -20px rgba(0,0,0,.8);
-    --shadow-lg:0 2px 8px rgba(0,0,0,.5), 0 30px 60px -32px rgba(0,0,0,.9);
-    --glow:rgba(194,98,47,.22);
+    --bg:#16110e; --bg-2:#1d1713;
+    --surface:#211a16; --surface-2:#2a221d; --surface-3:#342a23;
+    --ink:#f6eee4; --ink-2:#ddd0c1; --muted:#a89a8a;
+    --line:#352b24; --line-strong:#4a3d33;
+    --brand:#ff6e4f; --brand-ink:#ff8a70; --brand-soft:#3a1d15; --brand-glow:rgba(255,110,79,.25);
+    --gold:#f5c04f; --gold-soft:#3a2e15;
+    --mint:#5cc79f; --mint-soft:#14302a;
+    --pink:#5a3b37; --butter:#5a4a2a;
+    --shadow-sm:0 1px 2px rgba(0,0,0,.4);
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 30px -16px rgba(0,0,0,.8);
+    --shadow-lg:0 2px 8px rgba(0,0,0,.5),0 28px 56px -28px rgba(0,0,0,.9);
   }
   *,*::before,*::after{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
   body{
-    margin:0;min-height:100vh;
-    background:
-      radial-gradient(760px 420px at 50% -6%, var(--glow), transparent 72%),
-      var(--bg);
-    color:var(--ink);
+    margin:0;min-height:100vh;color:var(--ink);background:var(--bg);
     font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
-    line-height:1.65;letter-spacing:-0.005em;word-break:keep-all;
-    -webkit-font-smoothing:antialiased;
+    line-height:1.6;letter-spacing:-0.01em;word-break:keep-all;-webkit-font-smoothing:antialiased;
   }
   img{max-width:100%;display:block}
-  a{color:inherit}
-  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit}
+  :focus-visible{outline:2.5px solid var(--brand);outline-offset:3px;border-radius:10px}
   .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  .page{width:100%;max-width:540px;margin:0 auto;padding:12px 18px calc(110px + env(safe-area-inset-bottom))}
 
-  .page{width:100%;max-width:520px;margin:0 auto;padding:14px 18px 46px}
+  /* top bar */
+  .topbar{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:10px;
+    margin:0 -18px;padding:10px 18px;background:color-mix(in srgb,var(--bg) 82%,transparent);
+    backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
+  .topbar.scrolled{border-bottom-color:var(--line)}
+  .brand{display:inline-flex;align-items:center;gap:8px;font-size:.86rem;font-weight:800;letter-spacing:-.02em}
+  .brand img{width:28px;height:28px;border-radius:50%;object-fit:cover;border:1px solid var(--line-strong)}
+  .top-actions{display:flex;align-items:center;gap:6px}
+  .icon-btn{appearance:none;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;cursor:pointer;transition:background .15s,transform .15s}
+  .icon-btn:hover{background:var(--surface-2)} .icon-btn:active{transform:scale(.94)}
+  .icon-btn svg{width:16px;height:16px}
 
-  /* ---------- top bar ---------- */
-  .topbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:4px 2px 10px}
-  .brand{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:750;color:var(--muted);letter-spacing:-.01em}
-  .brand img{width:26px;height:26px;border-radius:50%;object-fit:cover;border:1px solid var(--line-strong);box-shadow:0 3px 8px -5px rgba(58,42,28,.6)}
-  .theme-switch{display:inline-flex;align-items:center;gap:2px;padding:3px;background:var(--surface-2);border:1px solid var(--line);border-radius:999px;flex:none}
-  .theme-switch button{
-    appearance:none;border:0;background:transparent;color:var(--muted);
-    width:32px;height:26px;border-radius:999px;display:grid;place-items:center;cursor:pointer;
-    transition:background .15s ease,color .15s ease;
-  }
-  .theme-switch button svg{width:15px;height:15px;display:block}
-  .theme-switch button:hover{color:var(--ink)}
-  .theme-switch button[aria-pressed="true"]{background:var(--surface);color:var(--accent);box-shadow:0 1px 3px rgba(58,42,28,.16)}
+  /* hero */
+  .hero{position:relative;margin-top:8px;padding:22px 20px 22px;border-radius:var(--r-lg);overflow:hidden;
+    background:radial-gradient(120% 90% at 0% 0%,var(--butter) 0%,transparent 55%),radial-gradient(120% 90% at 100% 0%,var(--pink) 0%,transparent 55%),var(--surface);
+    border:1px solid var(--line);box-shadow:var(--shadow)}
+  .hero-top{display:flex;align-items:center;gap:14px}
+  .hero-art{flex:none;width:112px;height:112px;border-radius:50%;background:#fff;border:3px solid #fff;box-shadow:0 10px 24px -12px rgba(48,30,16,.55);overflow:hidden}
+  .hero-art img{width:100%;height:100%;object-fit:cover;object-position:50% 62%;transform:scale(1.18)}
+  .live{display:inline-flex;align-items:center;gap:6px;font-size:.72rem;font-weight:800;color:var(--mint);background:var(--mint-soft);padding:4px 10px;border-radius:999px}
+  .live i{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 var(--mint);animation:pulse 1.8s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--mint) 55%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
+  .hero h1{margin:8px 0 0;font-size:1.5rem;line-height:1.28;font-weight:850;letter-spacing:-.045em}
+  .hero h1 em{font-style:normal;color:var(--brand-ink)}
+  .handle{margin:2px 0 0;font-size:.8rem;font-weight:700;color:var(--muted)}
+  .hero-copy{margin:14px 0 0;font-size:.95rem;font-weight:600;color:var(--ink-2);line-height:1.55}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0 0}
+  .stat{background:color-mix(in srgb,var(--surface) 86%,transparent);border:1px solid var(--line);border-radius:var(--r-sm);padding:10px 8px;text-align:center}
+  .stat b{display:block;font-size:1.12rem;font-weight:850;letter-spacing:-.03em;color:var(--ink);font-variant-numeric:tabular-nums}
+  .stat b.hot{color:var(--brand-ink)}
+  .stat span{display:block;margin-top:1px;font-size:.68rem;font-weight:700;color:var(--muted)}
+  .cta-row{display:grid;grid-template-columns:1.35fr 1fr;gap:8px;margin-top:14px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:52px;padding:0 16px;border-radius:16px;font-size:.95rem;font-weight:800;letter-spacing:-.02em;cursor:pointer;border:0;transition:transform .15s var(--ease),box-shadow .2s,filter .2s}
+  .btn svg{width:16px;height:16px;flex:none}
+  .btn-primary{color:#fff;background:linear-gradient(180deg,#ff6a4b,var(--brand));box-shadow:0 10px 22px -10px var(--brand-glow),inset 0 1px 0 rgba(255,255,255,.25)}
+  .btn-primary:hover{filter:brightness(1.04);transform:translateY(-1px)}
+  .btn-ghost{color:var(--ink);background:var(--surface);border:1px solid var(--line-strong)}
+  .btn-ghost:hover{background:var(--surface-2)}
+  .btn:active{transform:translateY(1px) scale(.99)}
+  .countdown{display:flex;align-items:center;justify-content:center;gap:6px;margin:12px 0 0;font-size:.76rem;font-weight:700;color:var(--muted)}
+  .countdown b{color:var(--ink);font-variant-numeric:tabular-nums;letter-spacing:.02em}
 
-  /* ---------- profile ---------- */
-  .profile{position:relative;text-align:center;padding:16px 20px 6px}
-  .avatar-wrap{position:relative;width:118px;margin:0 auto 16px}
-  .avatar-wrap::before{
-    content:"";position:absolute;inset:-9px;border-radius:50%;
-    background:conic-gradient(from 210deg, var(--gold), var(--accent), var(--gold-soft), var(--gold));
-    opacity:.75;filter:blur(7px);z-index:0;
-  }
-  .avatar{
-    position:relative;z-index:1;width:118px;height:118px;border-radius:50%;object-fit:cover;object-position:50% 40%;
-    background:var(--surface-2);border:3px solid var(--surface);
-    box-shadow:0 0 0 1px var(--line-strong), 0 18px 34px -20px rgba(58,42,28,.7);
-  }
-  .badge-live{
-    position:absolute;right:-6px;bottom:2px;z-index:2;
-    display:inline-flex;align-items:center;gap:5px;
-    font-size:.68rem;font-weight:750;color:var(--ink);
-    background:var(--surface);border:1px solid var(--line-strong);border-radius:999px;
-    padding:4px 9px;box-shadow:var(--shadow);
-  }
-  .badge-live .dot{width:6px;height:6px;border-radius:50%;background:var(--sage);box-shadow:0 0 0 3px color-mix(in srgb, var(--sage) 22%, transparent)}
-  h1{margin:0;font-size:1.42rem;line-height:1.3;letter-spacing:-0.04em;font-weight:850}
-  h1 .hl{
-    color:var(--accent-ink);padding:0 3px;border-radius:4px;
-    background:linear-gradient(transparent 62%, var(--accent-soft) 62%);
-  }
-  .handle{margin:3px 0 0;font-size:.86rem;font-weight:700;color:var(--accent-ink);letter-spacing:.01em}
-  .bio{margin:10px auto 0;max-width:37ch;font-size:.9rem;color:var(--muted);line-height:1.6}
-  .tags{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:14px 0 0;padding:0}
-  .tags li{
-    display:inline-flex;align-items:center;gap:5px;font-size:.72rem;font-weight:700;color:var(--muted);
-    background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 10px;
-  }
-  .tags li.gold{color:var(--accent-ink);background:var(--gold-soft);border-color:color-mix(in srgb, var(--gold) 34%, transparent)}
+  /* section */
+  section{scroll-margin-top:64px}
+  .sec{margin-top:34px}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px}
+  .eyebrow{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.08em;color:var(--brand-ink);text-transform:uppercase}
+  h2{margin:2px 0 0;font-size:1.28rem;line-height:1.3;font-weight:850;letter-spacing:-.04em}
+  .chip{flex:none;font-size:.72rem;font-weight:750;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 10px;white-space:nowrap}
+  .sec-sub{margin:6px 0 0;font-size:.84rem;color:var(--muted)}
+  .disclosure{display:flex;gap:8px;align-items:flex-start;margin:12px 0 0;padding:10px 12px;font-size:.74rem;line-height:1.55;color:var(--ink-2);background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent);border-radius:var(--r-sm)}
+  .disclosure b{flex:none;font-size:.68rem;font-weight:850;color:#7a5200;background:color-mix(in srgb,var(--gold) 35%,transparent);padding:1px 6px;border-radius:6px;margin-top:1px}
+  [data-theme="dark"] .disclosure b{color:var(--gold)}
 
-  /* ---------- business inquiry ---------- */
-  .inquiry{
-    display:inline-flex;align-items:center;gap:7px;
-    margin:16px auto 0;padding:9px 18px;
-    font-size:.82rem;font-weight:780;letter-spacing:-.01em;text-decoration:none;
-    color:var(--accent-ink);background:var(--surface);
-    border:1px solid color-mix(in srgb, var(--accent) 30%, transparent);
-    border-radius:999px;box-shadow:var(--shadow);
-    transition:background .16s ease,border-color .16s ease,transform .14s ease,box-shadow .16s ease;
-  }
-  .inquiry .ico{font-size:.95rem;line-height:1}
-  .inquiry:hover{
-    background:var(--accent-soft);border-color:color-mix(in srgb, var(--accent) 55%, transparent);
-    transform:translateY(-1px);box-shadow:var(--shadow-lg);
-  }
-  .inquiry:active{transform:translateY(0)}
+  /* featured deal */
+  .featured{position:relative;display:block;margin-top:14px;border-radius:var(--r-lg);overflow:hidden;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-lg);transition:transform .2s var(--ease),box-shadow .2s}
+  .featured:hover{transform:translateY(-2px)}
+  .feat-media{position:relative;aspect-ratio:16/10;background:#fff;display:grid;place-items:center;overflow:hidden}
+  .feat-media img{width:100%;height:100%;object-fit:contain;padding:14px}
+  .feat-media .emoji{font-size:4rem}
+  .ribbon{position:absolute;left:14px;top:14px;display:inline-flex;align-items:center;gap:5px;font-size:.74rem;font-weight:850;color:#fff;background:var(--ink);padding:6px 11px;border-radius:999px}
+  .disc-badge{position:absolute;right:14px;top:14px;display:grid;place-items:center;width:66px;height:66px;border-radius:50%;background:var(--brand);color:#fff;font-weight:900;line-height:1;box-shadow:0 10px 20px -8px var(--brand-glow);transform:rotate(-8deg)}
+  .disc-badge small{display:block;font-size:.62rem;font-weight:800;opacity:.9;margin-bottom:2px}
+  .disc-badge strong{font-size:1.3rem;letter-spacing:-.04em}
+  .feat-body{padding:16px 18px 18px}
+  .feat-name{margin:0;font-size:1.02rem;font-weight:800;line-height:1.4;letter-spacing:-.03em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .price-line{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .price-line .pct{font-size:1.3rem;font-weight:900;color:var(--brand-ink);letter-spacing:-.04em}
+  .price-line .now{font-size:1.36rem;font-weight:900;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+  .price-line .was{font-size:.82rem;color:var(--muted);text-decoration:line-through}
+  .save{display:inline-flex;margin-top:8px;font-size:.76rem;font-weight:800;color:var(--mint);background:var(--mint-soft);padding:3px 9px;border-radius:8px}
+  .meta{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:.76rem;color:var(--muted)}
+    .feat-cta{margin-top:14px;width:100%}
 
-  /* ---------- link rows ---------- */
-  nav.channels{margin-top:30px}
-  .links{display:grid;gap:9px;margin:0;padding:0;list-style:none}
-  .link-row{
-    display:flex;align-items:center;gap:12px;
-    background:var(--surface);border:1px solid var(--line);border-radius:16px;
-    padding:11px 13px;text-decoration:none;
-    box-shadow:var(--shadow);
-    transition:transform .14s ease,border-color .16s ease,box-shadow .16s ease,background .16s ease;
-  }
-  .link-row:hover{transform:translateY(-2px);border-color:var(--line-strong);box-shadow:var(--shadow-lg)}
-  .link-row:active{transform:translateY(0)}
-  .link-ico{
-    flex:none;width:40px;height:40px;border-radius:13px;display:grid;place-items:center;
-    font-size:1.15rem;line-height:1;
-    background:var(--surface-2);border:1px solid var(--line);
-  }
-  .link-txt{flex:1;min-width:0;display:flex;flex-direction:column}
-  .link-txt strong{font-size:.92rem;font-weight:780;letter-spacing:-.02em;line-height:1.35}
-  .link-txt em{font-style:normal;font-size:.75rem;color:var(--muted);line-height:1.45;margin-top:1px}
-  .link-row .chev{flex:none;color:var(--line-strong);font-size:1.1rem;line-height:1;transition:transform .16s ease,color .16s ease}
-  .link-row:hover .chev{color:var(--accent);transform:translateX(2px)}
-  .link-row.primary{background:linear-gradient(180deg,var(--accent-soft),var(--surface));border-color:color-mix(in srgb, var(--accent) 26%, transparent)}
-  .link-row.primary .link-ico{background:var(--surface);border-color:color-mix(in srgb, var(--accent) 22%, transparent)}
-  .link-row.primary .link-txt em{color:var(--accent-ink)}
+  /* deal list */
+  .deals{display:grid;gap:10px;margin:12px 0 0;padding:0;list-style:none}
+  .deal{display:flex;align-items:center;gap:12px;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow-sm);transition:transform .16s var(--ease),box-shadow .2s,border-color .2s}
+  .deal:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--line-strong)}
+  .thumb{position:relative;flex:none;width:76px;height:76px;border-radius:14px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;font-size:1.8rem}
+  .thumb img{width:100%;height:100%;object-fit:cover;border-radius:13px}
+  .thumb .pct{position:absolute;left:-6px;top:-6px;font-size:.7rem;font-weight:900;color:#fff;background:var(--brand);padding:3px 6px;border-radius:8px;box-shadow:0 4px 10px -4px var(--brand-glow)}
+  .deal-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+  .deal-name{font-size:.88rem;font-weight:750;line-height:1.38;letter-spacing:-.025em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .deal-price{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .deal-price .now{font-size:1rem;font-weight:850;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+  .deal-price .was{font-size:.72rem;color:var(--muted);text-decoration:line-through}
+  .deal-foot{display:flex;align-items:center;gap:6px;font-size:.7rem;color:var(--muted)}
+  .tag{display:inline-flex;font-size:.66rem;font-weight:800;color:var(--brand-ink);background:var(--brand-soft);border-radius:6px;padding:1px 6px}
+  .deal-go{flex:none;align-self:center;display:inline-flex;align-items:center;gap:2px;font-size:.74rem;font-weight:800;color:var(--brand-ink);background:var(--brand-soft);padding:8px 10px;border-radius:12px;transition:background .15s,color .15s}
+  .deal:hover .deal-go{background:var(--brand);color:#fff}
+  .deal-go svg{width:12px;height:12px}
+  .skel{height:100px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);position:relative;overflow:hidden}
+  .skel::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,var(--surface-2),transparent);transform:translateX(-100%);animation:sh 1.2s infinite}
+  @keyframes sh{to{transform:translateX(100%)}}
+  .empty{display:none;padding:22px 16px;text-align:center;font-size:.84rem;color:var(--muted);background:var(--surface);border:1px dashed var(--line-strong);border-radius:var(--r)}
+  .more-deals{display:flex;margin-top:12px}
 
-  /* ---------- picks ---------- */
-  .picks{margin-top:26px}
-  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;flex-wrap:wrap}
-  h2{margin:0;font-size:1.14rem;letter-spacing:-0.035em;font-weight:840}
-  .date-chip{
-    font-size:.72rem;font-weight:750;color:var(--muted);white-space:nowrap;
-    background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px 10px;
-  }
-  .sec-sub{margin:4px 0 0;font-size:.78rem;color:var(--muted);width:100%}
-  .notice{
-    display:flex;gap:8px;align-items:flex-start;
-    margin:14px 0 0;padding:9px 12px;
-    font-size:.72rem;line-height:1.55;color:var(--muted);
-    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
-  }
-  .notice > span:first-child{flex:none;font-size:.78rem;line-height:1.35}
-  .notice > span:last-child{flex:1 1 auto;min-width:0}
-  .prod-list{display:grid;gap:9px;margin:12px 0 0;padding:0;list-style:none}
-  .prod{
-    display:flex;align-items:center;gap:12px;
-    background:var(--surface);border:1px solid var(--line);border-radius:16px;
-    padding:12px 13px;text-decoration:none;box-shadow:var(--shadow);
-    transition:transform .14s ease,border-color .16s ease,box-shadow .16s ease;
-  }
-  .prod:hover{transform:translateY(-2px);border-color:var(--line-strong);box-shadow:var(--shadow-lg)}
-  .prod-thumb{
-    position:relative;flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
-    font-size:1.3rem;line-height:1;background:var(--surface-2);border:1px solid var(--line);
-  }
-  .prod-thumb.has-img{background:#fff;padding:0;border-radius:13px}
-  .prod-thumb-img{
-    width:100%;height:100%;object-fit:cover;display:block;
-    border-radius:12px;background:#fff;
-  }
-  .prod-rank{
-    position:absolute;left:-5px;top:-5px;
-    width:19px;height:19px;border-radius:50%;display:grid;place-items:center;
-    font-size:.64rem;font-weight:850;letter-spacing:0;
-    color:#fff9f2;background:var(--accent);box-shadow:0 2px 6px -3px rgba(58,42,28,.8);
-  }
-  [data-theme="dark"] .prod-rank{color:#241a12}
-  .prod-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
-  .prod-name{
-    font-size:.86rem;font-weight:730;line-height:1.38;letter-spacing:-.02em;
-    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
-  }
-  .prod-line{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
-  .disc{font-size:.82rem;font-weight:850;color:var(--accent-ink);letter-spacing:-.01em}
-  .price{font-size:.88rem;font-weight:830;letter-spacing:-.02em}
-  .orig{font-size:.72rem;color:var(--muted);text-decoration:line-through}
-  .prod-foot{display:flex;align-items:center;gap:6px;font-size:.7rem;color:var(--muted)}
-  .tag{
-    display:inline-flex;align-items:center;font-size:.66rem;font-weight:800;letter-spacing:.01em;
-    color:var(--accent-ink);background:var(--accent-soft);border-radius:6px;padding:1px 6px;
-  }
-  .tag.hot{color:#8a5a10;background:var(--gold-soft)}
-  [data-theme="dark"] .tag.hot{color:var(--gold)}
-  .prod-go{
-    flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;
-    background:var(--surface-2);border:1px solid var(--line);color:var(--muted);
-    transition:background .16s ease,color .16s ease,border-color .16s ease,transform .16s ease;
-  }
-  .prod:hover .prod-go{background:var(--accent);border-color:var(--accent);color:#fff9f2;transform:translateX(1px)}
-  [data-theme="dark"] .prod:hover .prod-go{color:#241a12}
-  .prod-go svg{width:14px;height:14px;display:block}
+  /* verdict */
+  .verdicts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+  .verdict{padding:12px 10px;border-radius:var(--r-sm);background:var(--surface);border:1px solid var(--line);text-align:center}
+  .verdict .stamp{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:2.5px solid currentColor;font-size:.78rem;font-weight:900;transform:rotate(-10deg)}
+  .verdict.pass{color:var(--mint)} .verdict.hold{color:#c98a00} .verdict.fail{color:var(--brand-ink)}
+  .verdict p{margin:6px 0 0;font-size:.72rem;font-weight:700;color:var(--ink-2);line-height:1.4}
 
-  /* skeleton */
-  .skel{height:70px;border-radius:16px;border:1px solid var(--line);background:var(--surface);position:relative;overflow:hidden}
-  .skel::after{
-    content:"";position:absolute;inset:0;
-    background:linear-gradient(90deg,transparent,color-mix(in srgb, var(--surface-2) 92%, transparent),transparent);
-    transform:translateX(-100%);animation:shimmer 1.3s ease-in-out infinite;
-  }
-  @keyframes shimmer{to{transform:translateX(100%)}}
+  /* blog menu */
+  .blog-card{margin-top:12px;padding:16px;border-radius:var(--r-lg);background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
+  .blog-top{display:flex;align-items:center;gap:12px}
+  .blog-ico{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:#03c75a;color:#fff;font-weight:900;font-size:1.1rem}
+  .blog-top strong{display:block;font-size:.98rem;font-weight:850;letter-spacing:-.03em}
+  .blog-top span{display:block;font-size:.76rem;color:var(--muted)}
+  .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+  .menu-item{display:flex;align-items:center;gap:10px;padding:12px;border-radius:14px;background:var(--surface-2);border:1px solid var(--line);transition:transform .15s var(--ease),background .15s}
+  .menu-item:hover{transform:translateY(-1px);background:var(--surface-3)}
+  .menu-item i{flex:none;width:30px;height:30px;border-radius:10px;display:grid;place-items:center;font-style:normal;font-size:1rem}
+  .menu-item b{display:block;font-size:.84rem;font-weight:800;letter-spacing:-.02em;line-height:1.25}
+  .menu-item small{display:block;font-size:.68rem;color:var(--muted);line-height:1.3}
 
-  .empty-pick{
-    display:none;padding:20px 16px;text-align:center;font-size:.8rem;color:var(--muted);
-    background:var(--surface);border:1px dashed var(--line-strong);border-radius:14px;
-  }
+  /* channels */
+  .channels{display:grid;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+  .ch{display:flex;align-items:center;gap:12px;padding:13px 14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow-sm);transition:transform .15s var(--ease),box-shadow .2s}
+  .ch:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+  .ch-ico{flex:none;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;color:#fff}
+  .ch-ico svg{width:21px;height:21px}
+  .ch-txt{flex:1;min-width:0}
+  .ch-txt strong{display:block;font-size:.92rem;font-weight:800;letter-spacing:-.025em}
+  .ch-txt em{display:block;font-style:normal;font-size:.75rem;color:var(--muted)}
+  .ch-arrow{flex:none;color:var(--line-strong);transition:transform .15s,color .15s}
+  .ch:hover .ch-arrow{color:var(--brand);transform:translateX(2px)}
+  .ch-arrow svg{width:16px;height:16px}
+  .ch.featured-ch{background:linear-gradient(135deg,var(--brand-soft),var(--surface) 70%);border-color:color-mix(in srgb,var(--brand) 25%,transparent)}
+  .pill-new{display:inline-block;margin-left:6px;font-size:.6rem;font-weight:900;color:#fff;background:var(--brand);padding:1px 6px;border-radius:6px;vertical-align:2px}
 
-  /* ---------- footer ---------- */
-  .site-foot{margin-top:34px;padding-top:20px;border-top:1px solid var(--line);text-align:center}
-  .foot-brand{display:inline-flex;align-items:center;gap:8px;font-size:.84rem;font-weight:780;letter-spacing:-.02em}
-  .foot-brand img{width:26px;height:26px;border-radius:50%;object-fit:cover;border:1px solid var(--line-strong)}
-  .foot-note{margin:10px auto 0;max-width:40ch;font-size:.68rem;line-height:1.6;color:var(--muted)}
-  .foot-links{display:flex;justify-content:center;gap:14px;margin:12px 0 0;font-size:.72rem;font-weight:700}
-  .foot-links a{text-decoration:none;color:var(--muted);border-bottom:1px solid transparent}
-  .foot-links a:hover{color:var(--accent-ink);border-bottom-color:currentColor}
-  .copy{margin:12px 0 0;font-size:.66rem;color:var(--muted);opacity:.8}
+  /* collab */
+  .collab{margin-top:34px;padding:20px;border-radius:var(--r-lg);background:var(--ink);color:#fff;display:flex;align-items:center;gap:14px}
+  [data-theme="dark"] .collab{background:var(--surface-3)}
+  .collab div{flex:1}
+  .collab strong{display:block;font-size:1rem;font-weight:850;letter-spacing:-.03em}
+  .collab span{display:block;font-size:.78rem;opacity:.75;margin-top:2px}
+  .collab a{flex:none;display:inline-flex;align-items:center;gap:6px;padding:11px 14px;border-radius:12px;background:#fff;color:#231b15;font-size:.84rem;font-weight:850}
 
-  @media (max-width:400px){
-    .page{padding:12px 14px 40px}
-    .avatar,.avatar-wrap{width:104px}
-    .avatar{height:104px}
-    h1{font-size:1.28rem}
-    .prod-thumb{width:42px;height:42px;font-size:1.2rem}
-    .prod-name{font-size:.82rem}
+  /* footer */
+  .foot{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);text-align:center}
+  .foot p{margin:0 auto;max-width:44ch;font-size:.7rem;line-height:1.65;color:var(--muted)}
+  .foot .copy{margin-top:10px;opacity:.8}
+
+  /* sticky CTA */
+  .sticky{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));z-index:40;width:min(504px,calc(100% - 28px));
+    transform:translate(-50%,140%);transition:transform .35s var(--ease);display:flex;align-items:center;gap:10px;padding:8px 8px 8px 14px;border-radius:20px;
+    background:color-mix(in srgb,var(--ink) 94%,transparent);color:#fff;box-shadow:0 18px 40px -16px rgba(0,0,0,.55);backdrop-filter:blur(10px)}
+  .sticky.show{transform:translate(-50%,0)}
+  .sticky .s-txt{flex:1;min-width:0;font-size:.8rem;line-height:1.35}
+  .sticky .s-txt b{display:block;font-size:.88rem;font-weight:850}
+  .sticky .s-txt span{opacity:.75}
+  .sticky .btn{min-height:44px;font-size:.86rem;border-radius:14px;padding:0 14px}
+
+  .reveal{opacity:0;transform:translateY(10px);transition:opacity .5s var(--ease),transform .5s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:380px){
+    .page{padding-left:14px;padding-right:14px}
+    .topbar{margin:0 -14px;padding:10px 14px}
+    .hero{padding:18px 16px}
+    .hero-art{width:92px;height:92px}
+    .hero h1{font-size:1.32rem}
+    .cta-row{grid-template-columns:1fr}
+    .thumb{width:64px;height:64px}
   }
-  @media (prefers-reduced-motion:reduce){
-    *{animation:none!important;transition:none!important}
-  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
 <main class="page">
 
-  <div class="topbar">
-    <span class="brand">
-      <img src="./assets/ddodam-avatar.png" width="26" height="26" alt="" aria-hidden="true">
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#top" aria-label="장바구니 탐정 또담 맨 위로">
+      <img src="./assets/ddodam-avatar.png" width="28" height="28" alt="" aria-hidden="true">
       장바구니 탐정 또담
-    </span>
-    <div class="theme-switch" role="group" aria-label="테마 선택">
-      <button type="button" data-theme-set="light" aria-pressed="false" title="라이트 모드">
-        <span class="sr-only">라이트</span>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+    </a>
+    <div class="top-actions">
+      <button type="button" class="icon-btn" id="share-btn" title="공유하기" aria-label="이 페이지 공유하기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>
       </button>
-      <button type="button" data-theme-set="dark" aria-pressed="false" title="다크 모드">
-        <span class="sr-only">다크</span>
+      <button type="button" class="icon-btn" id="theme-btn" title="다크 모드 전환" aria-label="다크 모드 전환">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.4 8.4 0 1 0 20 14.2z"/></svg>
       </button>
-      <button type="button" data-theme-set="system" aria-pressed="true" title="기기 설정 따르기">
-        <span class="sr-only">기기 설정</span>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="4.2" width="18.4" height="12.4" rx="2"/><path d="M8.5 20h7M12 16.6V20"/></svg>
-      </button>
     </div>
-  </div>
+  </header>
 
-  <section class="profile">
-    <div class="avatar-wrap">
-      <img class="avatar" src="./assets/ddodam-avatar.png" width="256" height="256" alt="장바구니 탐정 또담 프로필">
-      <span class="badge-live"><span class="dot" aria-hidden="true"></span>탐정 출동 중</span>
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-top">
+      <div class="hero-art"><img src="./assets/ddodam-profile.png" width="512" height="512" alt="탐정 모자를 쓴 또또 반장과 나비넥타이를 한 담이 형사"></div>
+      <div>
+        <span class="live"><i aria-hidden="true"></i>매일 07:10 특가 업데이트</span>
+        <h1 id="hero-title">장바구니 탐정 <em>또담</em></h1>
+        <p class="handle">@pi_ddodam</p>
+      </div>
     </div>
-    <h1>장바구니 탐정 <span class="hl">또담</span></h1>
-    <p class="handle">@pi_ddodam</p>
-    <p class="bio">장바구니에 또 담아버린 꿀템 &amp; 특가를 파헤치는 또담 탐정 🔍</p>
-    <ul class="tags">
-      <li class="gold">매일 07:10 추천템 새로 담기</li>
-      <li>가격·후기 직접 확인</li>
-    </ul>
-    <a class="inquiry" href="mailto:ws01corp@gmail.com?subject=%5B%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%20%ED%83%90%EC%A0%95%20%EB%98%90%EB%8B%B4%5D%20%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4%2F%ED%98%91%EC%97%85%20%EB%AC%B8%EC%9D%98">
-      <span class="ico" aria-hidden="true">✉️</span>
-      <span>비즈니스 문의</span>
-    </a>
+    <p class="hero-copy">사기 전에, 탐정견 둘이 먼저 써보고 판정합니다.<br>매일 아침 7시, 직접 확인한 특가만 다시 담아요.</p>
+    <div class="stats" aria-label="오늘의 특가 요약">
+      <div class="stat"><b id="stat-count">6개</b><span>오늘의 특가</span></div>
+      <div class="stat"><b class="hot" id="stat-max">-%</b><span>최대 할인</span></div>
+      <div class="stat"><b id="stat-reviews">-</b><span>누적 리뷰</span></div>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#deals" data-track="hero_deals">
+        오늘의 특가 보기
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+      </a>
+      <a class="btn btn-ghost" href="https://blog.naver.com/ugeniuss" target="_blank" rel="noopener noreferrer">판정 리뷰 보기</a>
+    </div>
+    <p class="countdown" aria-live="off">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      다음 특가 업데이트까지 <b id="countdown">--:--:--</b>
+    </p>
   </section>
 
-  <section class="picks" aria-labelledby="picks-title">
+  <section class="sec" id="deals" aria-labelledby="deals-title">
     <div class="sec-head">
-      <h2 id="picks-title">🔥 오늘의 또담 추천템</h2>
-      <span class="date-chip" id="updated-chip">기준일 불러오는 중</span>
-      <p class="sec-sub">골드박스가 열리는 아침 7시, 직접 확인한 특가만 다시 담아요.</p>
+      <div>
+        <span class="eyebrow">Today's Deals</span>
+        <h2 id="deals-title">오늘의 또담 특가</h2>
+      </div>
+      <span class="chip" id="updated-chip">불러오는 중</span>
     </div>
+    <p class="sec-sub">골드박스가 열리는 아침, 가격·리뷰를 직접 확인하고 담았어요.</p>
+    <p class="disclosure"><b>광고</b><span id="notice-text">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span></p>
 
-    <p class="notice">
-      <span aria-hidden="true">ℹ️</span>
-      <span id="notice-text">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
-    </p>
-
-    <ul class="prod-list" id="product-list" aria-busy="true">
-      <li class="skel" aria-hidden="true"></li>
-      <li class="skel" aria-hidden="true"></li>
-      <li class="skel" aria-hidden="true"></li>
+    <div id="featured-slot"></div>
+    <ul class="deals" id="product-list" aria-busy="true">
       <li class="skel" aria-hidden="true"></li>
       <li class="skel" aria-hidden="true"></li>
       <li class="skel" aria-hidden="true"></li>
     </ul>
-    <p class="empty-pick" id="empty-pick">오늘의 추천템을 정리하고 있어요. 잠시 뒤 다시 확인해 주세요 🔍</p>
+    <p class="empty" id="empty-pick">오늘의 특가를 정리하고 있어요. 잠시 뒤 다시 확인해 주세요.</p>
+    <div class="more-deals">
+      <a class="btn btn-ghost" style="width:100%" href="https://cshop.naver.com/pi_ddodam" target="_blank" rel="noopener noreferrer">
+        검증 꿀템 더 보기 · 네이버 크리에이터샵
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+    </div>
   </section>
 
-  <nav class="channels" aria-label="또담 채널">
-    <ul class="links">
-      <li>
-        <a class="link-row primary" href="https://cshop.naver.com/pi_ddodam" target="_blank" rel="noopener noreferrer">
-          <span class="link-ico" aria-hidden="true">🛍️</span>
-          <span class="link-txt">
-            <strong>네이버 크리에이터샵</strong>
-            <em>검증 꿀템 · 특가 모음</em>
-          </span>
-          <span class="chev" aria-hidden="true">›</span>
-        </a>
-      </li>
-      <li>
-        <a class="link-row" href="https://blog.naver.com/ugeniuss" target="_blank" rel="noopener noreferrer">
-          <span class="link-ico" aria-hidden="true">📝</span>
-          <span class="link-txt">
-            <strong>또담 탐정 네이버 블로그</strong>
-            <em>쓰고 남긴 솔직 후기 · 꿀팁</em>
-          </span>
-          <span class="chev" aria-hidden="true">›</span>
-        </a>
-      </li>
-      <li>
-        <a class="link-row" href="https://www.threads.com/@pi_ddodam" target="_blank" rel="noopener noreferrer">
-          <span class="link-ico" aria-hidden="true">🧵</span>
-          <span class="link-txt">
-            <strong>스레드 @pi_ddodam</strong>
-            <em>탐정의 하루 · 실시간 꿀팁</em>
-          </span>
-          <span class="chev" aria-hidden="true">›</span>
-        </a>
-      </li>
-      <li>
-        <a class="link-row" href="https://www.instagram.com/pi_ddodam" target="_blank" rel="noopener noreferrer">
-          <span class="link-ico" aria-hidden="true">📸</span>
-          <span class="link-txt">
-            <strong>인스타그램 @pi_ddodam</strong>
-            <em>한눈에 보는 꿀템 사진</em>
-          </span>
-          <span class="chev" aria-hidden="true">›</span>
-        </a>
-      </li>
-      <li>
-        <a class="link-row" href="https://pi-pick.github.io/ddodam-prompts/" target="_blank" rel="noopener noreferrer">
-          <span class="link-ico" aria-hidden="true">📚</span>
-          <span class="link-txt">
-            <strong>또담 무료 프롬프트 자료실</strong>
-            <em>바로 복사해서 쓰는 실전 프롬프트 12개</em>
-          </span>
-          <span class="chev" aria-hidden="true">›</span>
-        </a>
-      </li>
-    </ul>
-  </nav>
+  <section class="sec reveal" aria-labelledby="verdict-title">
+    <span class="eyebrow">How We Review</span>
+    <h2 id="verdict-title">또담 판정 기준</h2>
+    <p class="sec-sub">산 가격과 사용 기간을 먼저 밝히고, 강아지 있는 집 기준으로 털·냄새·소음·안전까지 봐요.</p>
+    <div class="verdicts">
+      <div class="verdict pass"><span class="stamp">합격</span><p>돈 주고<br>또 산다</p></div>
+      <div class="verdict hold"><span class="stamp">보류</span><p>상황 따라<br>괜찮다</p></div>
+      <div class="verdict fail"><span class="stamp">불합격</span><p>우리 집엔<br>안 맞았다</p></div>
+    </div>
+  </section>
 
-  <footer class="site-foot">
-    <span class="foot-brand">
-      <img src="./assets/ddodam-avatar.png" width="26" height="26" alt="" aria-hidden="true">
-      장바구니 탐정 또담
-    </span>
-    <p class="foot-note">이 페이지의 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·할인율은 확인 시점 기준이며 판매처 사정에 따라 달라질 수 있어요.</p>
-    <p class="foot-links">
-      <a href="https://www.threads.com/@pi_ddodam" target="_blank" rel="noopener noreferrer">스레드</a>
-      <a href="https://www.instagram.com/pi_ddodam" target="_blank" rel="noopener noreferrer">인스타그램</a>
-      <a href="https://blog.naver.com/ugeniuss" target="_blank" rel="noopener noreferrer">블로그</a>
-    </p>
+  <section class="sec reveal" aria-labelledby="blog-title">
+    <span class="eyebrow">Naver Blog</span>
+    <h2 id="blog-title">판정 리뷰, 블로그에서 자세히</h2>
+    <div class="blog-card">
+      <a class="blog-top" href="https://blog.naver.com/ugeniuss" target="_blank" rel="noopener noreferrer">
+        <span class="blog-ico" aria-hidden="true">N</span>
+        <span style="flex:1"><strong>장바구니 탐정 또담 블로그</strong><span>또또 반장 · 담이 형사의 내돈내산 판정 리뷰</span></span>
+      </a>
+      <div class="menu-grid">
+        <a class="menu-item" href="https://blog.naver.com/PostList.naver?blogId=ugeniuss&amp;categoryNo=49" target="_blank" rel="noopener noreferrer"><i style="background:#ffe1e7">🧺</i><span><b>생활템 수사</b><small>청소·주방·욕실템</small></span></a>
+        <a class="menu-item" href="https://blog.naver.com/PostList.naver?blogId=ugeniuss&amp;categoryNo=50" target="_blank" rel="noopener noreferrer"><i style="background:#fff0c7">✅</i><span><b>내돈내산 판정</b><small>한 달·6개월 써보니</small></span></a>
+        <a class="menu-item" href="https://blog.naver.com/PostList.naver?blogId=ugeniuss&amp;categoryNo=51" target="_blank" rel="noopener noreferrer"><i style="background:#dcf3ea">🐾</i><span><b>멍집 살림</b><small>털·냄새 잡는 법</small></span></a>
+        <a class="menu-item" href="https://blog.naver.com/PostList.naver?blogId=ugeniuss&amp;categoryNo=56" target="_blank" rel="noopener noreferrer"><i style="background:#e1eefc">📋</i><span><b>체험 수사 리포트</b><small>리빙·펫 체험단</small></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reveal" aria-labelledby="ch-title">
+    <span class="eyebrow">Channels</span>
+    <h2 id="ch-title">또담 탐정 따라가기</h2>
+    <ul class="channels">
+      <li><a class="ch featured-ch" href="https://cshop.naver.com/pi_ddodam" target="_blank" rel="noopener noreferrer">
+        <span class="ch-ico" style="background:#03c75a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span>
+        <span class="ch-txt"><strong>네이버 크리에이터샵 <span class="pill-new">추천</span></strong><em>또담이 검증한 꿀템 · 특가 모음</em></span>
+        <span class="ch-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a></li>
+      <li><a class="ch" href="https://www.threads.com/@pi_ddodam" target="_blank" rel="noopener noreferrer">
+        <span class="ch-ico" style="background:#111"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M16.5 11.2c-.3-2.6-2-3.9-4.4-3.9-2.3 0-3.8 1.5-3.8 3.3 0 1.9 1.6 2.9 3.6 2.9 3.4 0 4.6-2.6 4.1-5.4M17 12.4c.6 4.4-1.7 7.6-5.4 7.6C7.6 20 5 17 5 12s2.6-8 6.6-8c3.2 0 5.3 1.7 6 4.3"/></svg></span>
+        <span class="ch-txt"><strong>스레드 @pi_ddodam</strong><em>오늘의 수사템 · 실시간 꿀팁</em></span>
+        <span class="ch-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a></li>
+      <li><a class="ch" href="https://www.instagram.com/pi_ddodam" target="_blank" rel="noopener noreferrer">
+        <span class="ch-ico" style="background:linear-gradient(45deg,#f9a03f,#e1306c 55%,#833ab4)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg></span>
+        <span class="ch-txt"><strong>인스타그램 @pi_ddodam</strong><em>한눈에 보는 판정 카드</em></span>
+        <span class="ch-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a></li>
+      <li><a class="ch" href="https://pi-pick.github.io/ddodam-prompts/" target="_blank" rel="noopener noreferrer">
+        <span class="ch-ico" style="background:#7c5cff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h6M8 11h6"/></svg></span>
+        <span class="ch-txt"><strong>무료 프롬프트 자료실</strong><em>바로 복사해서 쓰는 실전 프롬프트 12개</em></span>
+        <span class="ch-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a></li>
+    </ul>
+  </section>
+
+  <aside class="collab reveal" aria-label="비즈니스 문의">
+    <div><strong>리빙 · 펫 브랜드 협업</strong><span>체험단 · 제품 리뷰 · 콘텐츠 제휴 문의</span></div>
+    <a href="mailto:ws01corp@gmail.com?subject=%5B%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88%20%ED%83%90%EC%A0%95%20%EB%98%90%EB%8B%B4%5D%20%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4%2F%ED%98%91%EC%97%85%20%EB%AC%B8%EC%9D%98">
+      문의하기
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </a>
+  </aside>
+
+  <footer class="foot">
+    <p>이 페이지의 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·할인율은 확인 시점 기준이며 판매처 사정에 따라 달라질 수 있어요.</p>
     <p class="copy">© 2026 장바구니 탐정 또담</p>
   </footer>
 
 </main>
+
+<div class="sticky" id="sticky" aria-hidden="true">
+  <div class="s-txt"><b id="sticky-title">오늘의 특가 6개</b><span id="sticky-sub">최대 할인 · 매일 07:10 업데이트</span></div>
+  <a class="btn btn-primary" href="#deals" tabindex="-1">특가 보기</a>
+</div>
 
 <script type="application/json" id="fallback-data">
 {
@@ -495,182 +463,165 @@
 (function () {
   "use strict";
 
-  /* ---------- theme ---------- */
+  /* ---------- theme (light / dark, remembers choice, follows device by default) ---------- */
   var THEME_KEY = "ddodam-theme";
   var mql = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
-
-  function savedTheme() {
-    try { return localStorage.getItem(THEME_KEY) || "system"; } catch (e) { return "system"; }
-  }
+  function savedTheme() { try { return localStorage.getItem(THEME_KEY) || "system"; } catch (e) { return "system"; } }
   function applyTheme(mode) {
     var dark = mode === "dark" || (mode === "system" && mql && mql.matches);
     document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", dark ? "#191512" : "#faf5ec");
-    var btns = document.querySelectorAll("[data-theme-set]");
-    for (var i = 0; i < btns.length; i++) {
-      btns[i].setAttribute("aria-pressed", btns[i].getAttribute("data-theme-set") === mode ? "true" : "false");
-    }
-  }
-  function setTheme(mode) {
-    try { localStorage.setItem(THEME_KEY, mode); } catch (e) {}
-    applyTheme(mode);
-  }
-  var themeBtns = document.querySelectorAll("[data-theme-set]");
-  for (var t = 0; t < themeBtns.length; t++) {
-    themeBtns[t].addEventListener("click", function () { setTheme(this.getAttribute("data-theme-set")); });
+    if (meta) meta.setAttribute("content", dark ? "#16110e" : "#fbf6ee");
   }
   applyTheme(savedTheme());
-  if (mql && mql.addEventListener) {
-    mql.addEventListener("change", function () { if (savedTheme() === "system") applyTheme("system"); });
-  }
+  if (mql && mql.addEventListener) mql.addEventListener("change", function () { if (savedTheme() === "system") applyTheme("system"); });
+  var themeBtn = document.getElementById("theme-btn");
+  if (themeBtn) themeBtn.addEventListener("click", function () {
+    var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+    applyTheme(next);
+  });
+
+  /* ---------- share ---------- */
+  var shareBtn = document.getElementById("share-btn");
+  if (shareBtn) shareBtn.addEventListener("click", function () {
+    var data = { title: document.title, text: "오늘의 또담 특가 확인해 보세요!", url: location.href.split("#")[0] };
+    if (navigator.share) { navigator.share(data).catch(function () {}); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(data.url).then(function () { shareBtn.title = "링크 복사 완료"; });
+  });
 
   /* ---------- helpers ---------- */
-  function won(n) {
-    var v = Number(n);
-    if (!isFinite(v) || v <= 0) return "";
-    return v.toLocaleString("ko-KR") + "원";
+  function won(n) { var v = Number(n); return isFinite(v) && v > 0 ? v.toLocaleString("ko-KR") + "원" : ""; }
+  function num(n) { var v = Number(n); return isFinite(v) && v > 0 ? v.toLocaleString("ko-KR") : ""; }
+  function compact(n) {
+    var v = Number(n); if (!isFinite(v) || v <= 0) return "-";
+    if (v >= 10000) return (Math.round(v / 1000) / 10).toLocaleString("ko-KR") + "만";
+    return v.toLocaleString("ko-KR");
   }
-  function num(n) {
-    var v = Number(n);
-    return isFinite(v) && v > 0 ? v.toLocaleString("ko-KR") : "";
-  }
-  function safeText(node, text) { node.textContent = text == null ? "" : String(text); }
-
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = String(text); return n; }
   function isProduct(p) {
     return p && typeof p.name === "string" && p.name.trim() &&
       typeof p.url === "string" && /^https:\/\/link\.coupang\.com\/a\//.test(p.url);
   }
+  function discountOf(p) {
+    var d = Number(p.discount);
+    if (isFinite(d) && d > 0) return Math.round(d);
+    var o = Number(p.original_price), c = Number(p.price);
+    return o > c && c > 0 ? Math.round((1 - c / o) * 100) : 0;
+  }
+  var ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
 
-  var ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>';
-
-  function productCard(p, idx) {
-    var li = document.createElement("li");
-
-    var a = document.createElement("a");
-    a.className = "prod";
-    a.href = p.url;
-    a.target = "_blank";
-    a.rel = "noopener noreferrer sponsored";
-
-    var thumb = document.createElement("span");
-    thumb.className = "prod-thumb";
-    thumb.setAttribute("aria-hidden", "true");
-    var rank = document.createElement("span");
-    rank.className = "prod-rank";
-    safeText(rank, p.rank || idx + 1);
+  function media(p, cls, w) {
+    var box = el("span", cls);
     if (typeof p.image === "string" && p.image.trim()) {
-      /* 제품 사진 썸네일. 로컬 파일이 없거나 못 읽으면 이모지로 폴백. */
       var img = document.createElement("img");
-      img.className = "prod-thumb-img";
-      img.src = p.image.trim();
-      img.alt = p.name;
-      img.width = 46;
-      img.height = 46;
-      img.loading = "lazy";
-      img.decoding = "async";
-      thumb.className += " has-img";
-      img.addEventListener("error", function () {
-        if (img.parentNode) img.parentNode.removeChild(img);
-        thumb.className = "prod-thumb";
-        thumb.insertBefore(document.createTextNode(p.emoji || "🛒"), rank);
-      });
-      thumb.appendChild(img);
+      img.src = p.image.trim(); img.alt = ""; img.width = w; img.height = w;
+      img.loading = "lazy"; img.decoding = "async";
+      img.addEventListener("error", function () { if (img.parentNode) img.parentNode.removeChild(img); box.insertBefore(el("span", "emoji", p.emoji || "🛒"), box.firstChild); });
+      box.appendChild(img);
     } else {
-      thumb.appendChild(document.createTextNode(p.emoji || "🛒"));
+      box.appendChild(el("span", "emoji", p.emoji || "🛒"));
     }
-    thumb.appendChild(rank);
+    return box;
+  }
 
-    var main = document.createElement("span");
-    main.className = "prod-main";
-
-    var name = document.createElement("span");
-    name.className = "prod-name";
-    safeText(name, p.name);
-
-    var line = document.createElement("span");
-    line.className = "prod-line";
-    if (p.discount) {
-      var disc = document.createElement("span");
-      disc.className = "disc";
-      safeText(disc, p.discount + "%");
-      line.appendChild(disc);
-    }
-    var price = document.createElement("span");
-    price.className = "price";
-    safeText(price, won(p.price));
-    line.appendChild(price);
-    if (p.original_price && Number(p.original_price) > Number(p.price)) {
-      var orig = document.createElement("span");
-      orig.className = "orig";
-      safeText(orig, won(p.original_price));
-      line.appendChild(orig);
-    }
-
-    var foot = document.createElement("span");
-    foot.className = "prod-foot";
-    if (p.badge) {
-      var tag = document.createElement("span");
-      tag.className = "tag" + (String(p.badge).indexOf("골드") === -1 ? " hot" : "");
-      safeText(tag, p.badge);
-      foot.appendChild(tag);
-    }
-    if (p.reviews) {
-      var rv = document.createElement("span");
-      safeText(rv, "리뷰 " + num(p.reviews));
-      foot.appendChild(rv);
-    }
-
-    main.appendChild(name);
-    main.appendChild(line);
-    main.appendChild(foot);
-
-    var go = document.createElement("span");
-    go.className = "prod-go";
-    go.setAttribute("aria-hidden", "true");
-    go.innerHTML = ARROW;
-
-    a.appendChild(thumb);
-    a.appendChild(main);
-    a.appendChild(go);
+  /* featured: the biggest discount of the day, shown large */
+  function featuredCard(p) {
+    var a = el("a", "featured");
+    a.href = p.url; a.target = "_blank"; a.rel = "noopener noreferrer sponsored";
     a.setAttribute("aria-label", p.name + " — 쿠팡에서 보기 (새 창)");
+    a.setAttribute("data-track", "featured");
+    var m = media(p, "feat-media", 640);
+    var rib = el("span", "ribbon", "🔍 오늘의 최대 할인"); m.appendChild(rib);
+    var d = discountOf(p);
+    if (d) { var b = el("span", "disc-badge"); b.appendChild(el("small", null, "할인")); b.appendChild(el("strong", null, d + "%")); m.appendChild(b); }
+    a.appendChild(m);
+
+    var body = el("div", "feat-body");
+    body.appendChild(el("p", "feat-name", p.name));
+    var line = el("div", "price-line");
+    if (d) line.appendChild(el("span", "pct", d + "%"));
+    line.appendChild(el("span", "now", won(p.price)));
+    if (Number(p.original_price) > Number(p.price)) line.appendChild(el("span", "was", won(p.original_price)));
+    body.appendChild(line);
+    var saved = Number(p.original_price) - Number(p.price);
+    if (saved > 0) body.appendChild(el("span", "save", won(saved) + " 아끼는 중"));
+    var meta = el("div", "meta");
+    if (p.badge) meta.appendChild(el("span", "tag", p.badge));
+    if (p.reviews) { meta.appendChild(el("span", null, "리뷰 " + num(p.reviews) + "개")); }
+    body.appendChild(meta);
+    var cta = el("span", "btn btn-primary feat-cta");
+    cta.innerHTML = "쿠팡에서 지금 가격 확인 " + ARROW;
+    body.appendChild(cta);
+    a.appendChild(body);
+    return a;
+  }
+
+  function dealRow(p) {
+    var li = document.createElement("li");
+    var a = el("a", "deal");
+    a.href = p.url; a.target = "_blank"; a.rel = "noopener noreferrer sponsored";
+    a.setAttribute("aria-label", p.name + " — 쿠팡에서 보기 (새 창)");
+    var t = media(p, "thumb", 152);
+    var d = discountOf(p);
+    if (d) t.appendChild(el("span", "pct", d + "%"));
+    a.appendChild(t);
+    var main = el("span", "deal-main");
+    main.appendChild(el("span", "deal-name", p.name));
+    var pr = el("span", "deal-price");
+    pr.appendChild(el("span", "now", won(p.price)));
+    if (Number(p.original_price) > Number(p.price)) pr.appendChild(el("span", "was", won(p.original_price)));
+    main.appendChild(pr);
+    var foot = el("span", "deal-foot");
+    if (p.badge) foot.appendChild(el("span", "tag", p.badge));
+    if (p.reviews) foot.appendChild(el("span", null, "리뷰 " + num(p.reviews)));
+    main.appendChild(foot);
+    a.appendChild(main);
+    var go = el("span", "deal-go"); go.innerHTML = "보기" + ARROW; go.setAttribute("aria-hidden", "true");
+    a.appendChild(go);
     li.appendChild(a);
     return li;
   }
 
   function formatDate(v) {
-    if (!v) return "";
-    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(v));
-    if (m) return m[1] + "." + m[2] + "." + m[3];
-    return String(v);
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(v || ""));
+    return m ? Number(m[2]) + "월 " + Number(m[3]) + "일" : "";
   }
+  function setText(id, text) { var n = document.getElementById(id); if (n) n.textContent = text; }
 
   function render(data) {
     var list = document.getElementById("product-list");
-    var chip = document.getElementById("updated-chip");
+    var slot = document.getElementById("featured-slot");
     var empty = document.getElementById("empty-pick");
-    var noticeText = document.getElementById("notice-text");
-
-    if (noticeText && data && data.notice) safeText(noticeText, data.notice);
+    if (data && data.notice) setText("notice-text", data.notice);
 
     var items = (data && Array.isArray(data.products) ? data.products : []).filter(isProduct);
-    list.innerHTML = "";
+    items.sort(function (a, b) { return (Number(a.rank) || 99) - (Number(b.rank) || 99); });
+    list.innerHTML = ""; slot.innerHTML = "";
+    list.setAttribute("aria-busy", "false");
 
     if (!items.length) {
-      list.hidden = true;
-      list.setAttribute("aria-busy", "false");
-      empty.style.display = "block";
-      if (chip) safeText(chip, "준비 중");
+      list.hidden = true; empty.style.display = "block";
+      setText("updated-chip", "준비 중");
       return;
     }
 
-    list.hidden = false;
-    empty.style.display = "none";
-    for (var i = 0; i < items.length; i++) list.appendChild(productCard(items[i], i));
-    list.setAttribute("aria-busy", "false");
+    var best = items[0], bestD = discountOf(best), reviews = 0;
+    for (var i = 0; i < items.length; i++) {
+      var d = discountOf(items[i]);
+      if (d > bestD) { best = items[i]; bestD = d; }
+      reviews += Number(items[i].reviews) || 0;
+    }
+    slot.appendChild(featuredCard(best));
+    for (var j = 0; j < items.length; j++) if (items[j] !== best) list.appendChild(dealRow(items[j]));
+    list.hidden = false; empty.style.display = "none";
 
-    var d = formatDate(data.updated_at);
-    if (chip) safeText(chip, d ? d + " 기준" : "오늘의 특가");
+    var date = formatDate(data.updated_at);
+    setText("updated-chip", date ? date + " 기준" : "오늘의 특가");
+    setText("stat-count", items.length + "개");
+    setText("stat-max", bestD ? bestD + "%" : "-");
+    setText("stat-reviews", compact(reviews));
+    setText("sticky-title", "오늘의 특가 " + items.length + "개" + (bestD ? " · 최대 " + bestD + "%" : ""));
   }
 
   function readFallback() {
@@ -679,29 +630,46 @@
     try { return JSON.parse(node.textContent); } catch (e) { return null; }
   }
 
-  /* products.json is the single source of truth; the inline copy above is only a
-     fallback for the rare case the file cannot be fetched. */
+  /* products.json is the single source of truth; the inline copy is only a fallback. */
   function load() {
-    var fallback = readFallback();
-    var done = false;
-    function useFallback() {
-      if (done) return;
-      done = true;
-      if (fallback) render(fallback);
-      else render(null);
-    }
+    var fallback = readFallback(), done = false;
+    function useFallback() { if (done) return; done = true; render(fallback); }
     if (!window.fetch) { useFallback(); return; }
     var timer = setTimeout(useFallback, 3500);
     fetch("./products.json", { cache: "no-store" })
       .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-      .then(function (data) {
-        if (done) return;
-        done = true; clearTimeout(timer); render(data);
-      })
+      .then(function (data) { if (done) return; done = true; clearTimeout(timer); render(data); })
       .catch(function () { clearTimeout(timer); useFallback(); });
   }
-
   load();
+
+  /* ---------- countdown to the next 07:10 KST update ---------- */
+  var cd = document.getElementById("countdown");
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function tick() {
+    if (!cd) return;
+    var now = Date.now();
+    var kst = new Date(now + 9 * 3600 * 1000);
+    var target = Date.UTC(kst.getUTCFullYear(), kst.getUTCMonth(), kst.getUTCDate(), 7, 10, 0) - 9 * 3600 * 1000;
+    if (target <= now) target += 24 * 3600 * 1000;
+    var s = Math.max(0, Math.floor((target - now) / 1000));
+    cd.textContent = pad(Math.floor(s / 3600)) + ":" + pad(Math.floor(s % 3600 / 60)) + ":" + pad(s % 60);
+  }
+  tick(); setInterval(tick, 1000);
+
+  /* ---------- sticky CTA + top bar state + reveal ---------- */
+  var sticky = document.getElementById("sticky"), topbar = document.getElementById("topbar");
+  var hero = document.getElementById("top"), deals = document.getElementById("deals");
+  if ("IntersectionObserver" in window) {
+    var heroOut = false, dealsIn = false;
+    var update = function () { var show = heroOut && !dealsIn; sticky.classList.toggle("show", show); sticky.setAttribute("aria-hidden", show ? "false" : "true"); };
+    new IntersectionObserver(function (e) { heroOut = !e[0].isIntersecting; topbar.classList.toggle("scrolled", heroOut); update(); }, { threshold: 0 }).observe(hero);
+    new IntersectionObserver(function (e) { dealsIn = e[0].isIntersecting; update(); }, { threshold: 0.05 }).observe(deals);
+    var ro = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("in"); ro.unobserve(x.target); } }); }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach(function (n) { ro.observe(n); });
+  } else {
+    document.querySelectorAll(".reveal").forEach(function (n) { n.classList.add("in"); });
+  }
 })();
 </script>
 </body>
