@@ -1,5 +1,32 @@
 [
   {
+    "id": "t-20261203-4",
+    "date": "2026-12-03",
+    "slot": "23시",
+    "title": "우산은 두 개가 답 — 현관용 장우산과 가방용 접이식",
+    "thread_url": "",
+    "products": [
+      {
+        "name": "코멧 베이직 자동 장우산",
+        "price": 8690,
+        "rating": 4.6,
+        "reviews": 3965,
+        "checked_at": "2026-12-03 22:46",
+        "link": "https://link.coupang.com/a/jaDWstxBW8",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/7619582997139456-21fe8d34-1f40-4a22-87b6-b216559e486f.jpg"
+      },
+      {
+        "name": "아머렉스 UV자외선차단 3단자동우산 접이식 암막 우양산 자동 3단 우산",
+        "price": 9900,
+        "rating": 4.6,
+        "reviews": 19622,
+        "checked_at": "2026-12-03 22:59",
+        "link": "https://link.coupang.com/a/jaDXgkd2JM",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b2cb/bec4260a5973de366f6ea846d62df2960409ad56f4ea6498d6bb0a38fe97.png"
+      }
+    ]
+  },
+  {
     "id": "t-20261203-2",
     "date": "2026-12-03",
     "slot": "14시",
