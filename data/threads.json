@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "t-20261203-1",
+    "date": "2026-12-03",
+    "slot": "12시",
+    "title": "부모님 댁에 두면 좋은 것 — 보온 도시락과 담요",
+    "thread_url": "",
+    "products": [
+      {
+        "name": "써모스 일체형 대용량 보온도시락 + 보온백 + 수저 세트, 샌드베이지, 1개",
+        "price": 25900,
+        "rating": 4.7,
+        "reviews": 5289,
+        "checked_at": "2026-12-03 11:53",
+        "link": "https://link.coupang.com/a/jaDPC71usm",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2623886264574336-ef7198ac-b6d8-41a8-9932-1745909c974a.jpg"
+      },
+      {
+        "name": "더자리 마이블랭킷 극세사 담요",
+        "price": 5200,
+        "rating": 4.7,
+        "reviews": 50439,
+        "checked_at": "2026-12-03 11:54",
+        "link": "https://link.coupang.com/a/jaDRb148U8",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/43339569452138-1d0cac65-917c-4658-896b-2c78139f7ecf.jpg"
+      }
+    ]
+  }
+]
