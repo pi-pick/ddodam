@@ -1,5 +1,32 @@
 [
   {
+    "id": "t-20261203-2",
+    "date": "2026-12-03",
+    "slot": "14시",
+    "title": "몸으로 버티는 일에 필요한 두 가지 — 장갑과 무릎 패드",
+    "thread_url": "",
+    "products": [
+      {
+        "name": "태화 올에이 고무장갑, 핑크, 중(M), 10개",
+        "price": 15230,
+        "rating": 4.7,
+        "reviews": 13924,
+        "checked_at": "2026-12-03 13:44",
+        "link": "https://link.coupang.com/a/jaDSjQaPIG",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2016/10/20/14/4/a653f722-bba7-4736-9308-68393ed2ec59.jpg"
+      },
+      {
+        "name": "터프빌트 무릎보호대 TB-KP-1, 1세트",
+        "price": 9220,
+        "rating": 4.6,
+        "reviews": 1166,
+        "checked_at": "2026-12-03 13:44",
+        "link": "https://link.coupang.com/a/jaDTqPPPUW",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6597/018aba238441b776bfe91b1032a34908f5316ccf77c89d956e9c51c4d597.jpg"
+      }
+    ]
+  },
+  {
     "id": "t-20261203-1",
     "date": "2026-12-03",
     "slot": "12시",
