@@ -1,5 +1,32 @@
 [
   {
+    "id": "t-20261204-1",
+    "date": "2026-12-04",
+    "slot": "12시",
+    "title": "설거지 뒤를 줄여주는 두 가지 — 2단 식기건조대와 1단 물빠짐 세트",
+    "thread_url": "",
+    "products": [
+      {
+        "name": "코멧 키친 식기건조대 2단 41.5 x 34 x 37.5 cm, 화이트, 1개",
+        "price": 19990,
+        "rating": 4.6,
+        "reviews": 337,
+        "checked_at": "2026-12-04 12:11",
+        "link": "https://link.coupang.com/a/jcjwYwLVYW",
+        "image": "https://t3c.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/247465143897705-6a2bd625-ad86-4f2f-b775-a920bbb63ea8.jpg"
+      },
+      {
+        "name": "트레벨 올스텐 1단 식기건조대 + 스텐 물받이 쟁반 세트, 실버, 1세트",
+        "price": 12590,
+        "rating": 4.4,
+        "reviews": 48,
+        "checked_at": "2026-12-04 13:06",
+        "link": "https://link.coupang.com/a/jcjvK9w0OG",
+        "image": "https://thumbnail14.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/warcnyyb/c114aa168fb94db5b175608512067731.jpg"
+      }
+    ]
+  },
+  {
     "id": "t-20261203-4",
     "date": "2026-12-03",
     "slot": "23시",
