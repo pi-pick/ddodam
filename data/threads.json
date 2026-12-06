@@ -1,5 +1,32 @@
 [
   {
+    "id": "t-20261206-1",
+    "date": "2026-12-06",
+    "slot": "12시",
+    "title": "매일 밥을 만드는 주방 — 빨아 쓰는 극세사 행주와 반찬 담는 밀폐용기",
+    "thread_url": "",
+    "products": [
+      {
+        "name": "코멧 키친 빨아쓰는 극세사 행주, 30 x 30 cm, 10개",
+        "price": 3900,
+        "rating": 4.7,
+        "reviews": 959,
+        "checked_at": "2026-12-06 11:50",
+        "link": "https://link.coupang.com/a/jfDoIEBIpo",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1667005908544044-58dc5c7c-c1c9-46a5-bca5-14fa256a6de6.png"
+      },
+      {
+        "name": "코멧 국내생산 BPA FREE 클리어 직사각 밀폐용기, 1.3L, 2개",
+        "price": 7290,
+        "rating": 4.7,
+        "reviews": 22702,
+        "checked_at": "2026-12-06 11:52",
+        "link": "https://link.coupang.com/a/jfDwzObQLk",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/b849/d3511bbe0e3008417dd9a29ca0a29bbe6a7f7429461a3aeb154aaa29d04b.jpg"
+      }
+    ]
+  },
+  {
     "id": "t-20261205-4",
     "date": "2026-12-05",
     "slot": "23시",
