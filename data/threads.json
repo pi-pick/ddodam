@@ -1,5 +1,32 @@
 [
   {
+    "id": "t-20261206-3",
+    "date": "2026-12-06",
+    "slot": "21시",
+    "title": "배달비 줄이기 — 전자레인지 찜기와 에어프라이어 종이호일",
+    "thread_url": "",
+    "products": [
+      {
+        "name": "코멧 전자레인지 찜기 550ml + 1200ml 세트, 아이보리, 1세트",
+        "price": 6490,
+        "rating": 4.7,
+        "reviews": 12687,
+        "checked_at": "2026-12-06 20:56",
+        "link": "https://link.coupang.com/a/jgfYE3dv6i",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/95377897584443-30a2d55d-b043-4289-af28-ced7d0c1455e.jpg"
+      },
+      {
+        "name": "코멧 에어프라이어 종이호일 대형 23 cm, 23cm, 150개입, 1개",
+        "price": 6990,
+        "rating": 4.8,
+        "reviews": 15467,
+        "checked_at": "2026-12-06 21:01",
+        "link": "https://link.coupang.com/a/jgf0d1dC2K",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/63106781558177-dcdbb273-8f35-4fdb-b614-1ace39e72595.jpg"
+      }
+    ]
+  },
+  {
     "id": "t-20261206-2",
     "date": "2026-12-06",
     "slot": "14시",
