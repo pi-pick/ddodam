@@ -1,5 +1,32 @@
 [
   {
+    "id": "t-20261208-1",
+    "date": "2026-12-08",
+    "slot": "12시",
+    "title": "잠 안 오는 밤에 켜두는 취침등 2종",
+    "thread_url": "",
+    "products": [
+      {
+        "name": "홈플래닛 광센서 LED 취침등 콘센트형, 화이트",
+        "price": 5000,
+        "rating": 4.5,
+        "reviews": 4562,
+        "checked_at": "2026-12-08 12:04",
+        "link": "https://link.coupang.com/a/jiWUbQeJBk",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1034149255062394-d4c6e0ea-32ae-4331-872c-54527e8374c6.jpg"
+      },
+      {
+        "name": "히즈엔 KC인증 무선 수면 무드등 LED 테이블 조명, 3톤, 리모컨 포함",
+        "price": 7660,
+        "rating": 4.5,
+        "reviews": 825,
+        "checked_at": "2026-12-08 12:04",
+        "link": "https://link.coupang.com/a/jiWVZec8wS",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/42e4/ebdef029aa004d000972313ca32c5c18476f8156b89e61617fb35ef00f00.png"
+      }
+    ]
+  },
+  {
     "id": "t-20261207-4",
     "date": "2026-12-07",
     "slot": "23시",
