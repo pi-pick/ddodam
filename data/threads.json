@@ -1,5 +1,32 @@
 [
   {
+    "id": "t-20261208-2",
+    "date": "2026-12-08",
+    "slot": "14시",
+    "title": "집에서 10분 — 도톰한 요가매트와 스트랩 세트",
+    "thread_url": "",
+    "products": [
+      {
+        "name": "코멧 NBR 10mm 요가매트, 네이비, 1개",
+        "price": 7760,
+        "rating": 4.5,
+        "reviews": 37200,
+        "checked_at": "2026-12-08 13:59",
+        "link": "https://link.coupang.com/a/jiXEFrqNc4",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1347256611565016-c346523f-f6a8-43b3-9810-f690524d1a26.jpg"
+      },
+      {
+        "name": "아리프 NBR 요가매트 + 스트랩 세트, 라이트 베이지, 1세트",
+        "price": 11900,
+        "rating": 4.5,
+        "reviews": 6868,
+        "checked_at": "2026-12-08 14:01",
+        "link": "https://link.coupang.com/a/jiXGyjbT64",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/01/23/14/1/120bd053-3a39-49f3-9b19-41c191e206b9.jpg"
+      }
+    ]
+  },
+  {
     "id": "t-20261208-1",
     "date": "2026-12-08",
     "slot": "12시",
