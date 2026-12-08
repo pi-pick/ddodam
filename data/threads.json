@@ -1,5 +1,32 @@
 [
   {
+    "id": "t-20261208-3",
+    "date": "2026-12-08",
+    "slot": "21시",
+    "title": "하루 종일 서서 일하는 날 — 발 편한 기능성 깔창 2종",
+    "thread_url": "",
+    "products": [
+      {
+        "name": "소웨이브 인체공학 신발깔창 발편한 푹신한 아치 쿠션 구름깔창",
+        "price": 8510,
+        "rating": 4.6,
+        "reviews": 36880,
+        "checked_at": "2026-12-08 21:38",
+        "link": "https://link.coupang.com/a/jiXIuc933A",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/40eb/cc8340fa5a19dbdc9d99ba632db09c44fddc83e45b29e66d69322d351206.png"
+      },
+      {
+        "name": "젠풋 1+1 발편한 기능성 깔창, 블랙, 2세트",
+        "price": 5800,
+        "rating": 4.6,
+        "reviews": 25207,
+        "checked_at": "2026-12-08 21:40",
+        "link": "https://link.coupang.com/a/jiXKipokhM",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/8f81/92ac669a60980ac793bcccd24ae1a05f6b991a2952d5625541d8147d3442.png"
+      }
+    ]
+  },
+  {
     "id": "t-20261208-2",
     "date": "2026-12-08",
     "slot": "14시",
