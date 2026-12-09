@@ -10,7 +10,7 @@
   # 2) 전체 검증만
   python3 threads_tool.py check
 
-  # 3) 14일 지난 카드를 data/threads-archive.json 으로 이동
+  # 3) 5일 지난 카드를 data/threads-archive.json 으로 이동
   python3 threads_tool.py archive
 
   # 4) 7일 지나 가격을 다시 실측해야 하는 상품 목록
@@ -69,7 +69,7 @@ IMAGE_RE = re.compile(r"^(https://\S+|(\./)?assets/[A-Za-z0-9._/-]+\.(jpg|jpeg|p
 BANNED = ["건강기능식품", "영양제", "유산균", "프로바이오틱스", "비타민", "오메가3", "루테인", "홍삼", "콜라겐",
           "다이어트보조", "의료기기", "혈압계", "혈당", "체온계", "보청기", "마스크팩 의료", "저주파", "찜질기 의료"]
 
-RECENT_DAYS = 14
+RECENT_DAYS = 5
 RECHECK_DAYS = 7
 
 

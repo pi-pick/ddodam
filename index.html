@@ -344,7 +344,7 @@
         <span class="eyebrow">Threads Picks</span>
         <h2 id="threads-title">🔍 스레드 수사 기록</h2>
       </div>
-      <span class="chip" id="threads-chip">최근 14일</span>
+      <span class="chip" id="threads-chip">최근 5일</span>
     </div>
     <p class="sec-sub">스레드 타래에서 소개한 상품을 한곳에 모았어요. 가격·평점은 확인 시각 기준이에요.</p>
     <p class="disclosure"><b>광고</b><span class="notice-mirror">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span></p>
@@ -787,11 +787,11 @@
     var sec = document.getElementById("threads"), list = document.getElementById("thread-list");
     getJSON("./data/threads.json").then(function (data) {
       var today = kstToday(), cards = asCards(data);
-      var recent = cards.filter(function (c) { var d = dateVal(c.date); return today - d <= 13 * DAY && d <= today + DAY; });
+      var recent = cards.filter(function (c) { var d = dateVal(c.date); return today - d <= 4 * DAY && d <= today + DAY; });
       var older = cards.length - recent.length;
       list.innerHTML = ""; list.setAttribute("aria-busy", "false");
       recent.forEach(function (c) { list.appendChild(threadCard(c, today - dateVal(c.date) < DAY)); });
-      if (recent.length) { sec.hidden = false; setText("threads-chip", "최근 14일 · " + recent.length + "건"); }
+      if (recent.length) { sec.hidden = false; setText("threads-chip", "최근 5일 · " + recent.length + "건"); }
       var wrap = document.getElementById("archive-wrap");
       getJSON("./data/threads-archive.json")
         .then(function (a) { if (older > 0 || asCards(a).length) wrap.hidden = false; })
@@ -807,7 +807,7 @@
     Promise.all([getJSON("./data/threads-archive.json").catch(function () { return []; }), getJSON("./data/threads.json").catch(function () { return []; })])
       .then(function (res) {
         var today = kstToday();
-        var old = asCards(res[1]).filter(function (c) { return today - dateVal(c.date) > 13 * DAY; }).concat(asCards(res[0]));
+        var old = asCards(res[1]).filter(function (c) { return today - dateVal(c.date) > 4 * DAY; }).concat(asCards(res[0]));
         list.innerHTML = "";
         old.forEach(function (c) { list.appendChild(threadCard(c, false)); });
         list.hidden = !old.length;
