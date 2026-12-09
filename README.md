@@ -78,7 +78,7 @@ Settings → Pages → Source: *Deploy from a branch*, Branch: `main` / `/ (root
 
 ## 🔍 스레드 수사 기록 (파트너스 타래 카드)
 
-골드박스 "오늘의 또담 추천템"(`products.json`, 매일 07시 갱신)과 별개로, 스레드 파트너스 타래 1개 = 카드 1장을 `data/threads.json`에 쌓습니다. 페이지에서는 골드박스 목록 아래 "🔍 스레드 수사 기록" 섹션에 최근 14일 치만 보이고, 카드마다 `https://pi-pick.github.io/ddodam/#<id>` 주소로 바로 갈 수 있습니다. 섹션 맨 위 공정위 문구는 `products.json`의 `notice`(페이지 상단 문구)를 그대로 씁니다.
+골드박스 "오늘의 또담 추천템"(`products.json`, 매일 07시 갱신)과 별개로, 스레드 파트너스 타래 1개 = 카드 1장을 `data/threads.json`에 쌓습니다. 페이지에서는 골드박스 목록 아래 "🔍 스레드 수사 기록" 섹션에 최근 5일 치만 보이고, 카드마다 `https://pi-pick.github.io/ddodam/#<id>` 주소로 바로 갈 수 있습니다. 섹션 맨 위 공정위 문구는 `products.json`의 `notice`(페이지 상단 문구)를 그대로 씁니다. 카드에 토스쇼핑 쉐어링크 상품이 하나라도 있으면 토스 공정위 문구도 함께 표시됩니다.
 
 발행 순서 (반드시 이 순서대로)
 1. 1~4번 글 원고 확정
@@ -90,5 +90,27 @@ Settings → Pages → Source: *Deploy from a branch*, Branch: `main` / `/ (root
 7. 1~4번 글 발행 → 5번 클릭 유도글 발행 (쿠팡 링크 금지, 카드 주소 `pi-pick.github.io/ddodam/#<id>`는 가능, 1~3문장, 카드 제목과 같은 이름)
 
 카드 형식과 명령어는 `threads_tool.py` 맨 위 설명을 보세요.
-- `check`: 전체 검증 / `archive`: 14일 지난 카드를 `data/threads-archive.json`으로 이동
+- `check`: 전체 검증 / `archive`: 5일 지난 카드를 `data/threads-archive.json`으로 이동
 - `stale`: 7일 지나 다시 실측할 상품 목록 / `update`: 재실측 가격·평점·리뷰·품절(`--soldout`) 반영
+- 상품 `link` 는 쿠팡(`https://link.coupang.com/a/…`) 또는 토스쇼핑 쉐어링크(`https://toss.shopping/_m/…`). 토스쇼핑은 웹에 가격을 노출하지 않아 토스 링크 상품은 `price` 를 비워도 됩니다.
+
+
+## 🛒 오늘의 토스 특가 (`data/toss.json`)
+
+"🔍 스레드 수사 기록" 아래·"또담 판정 기준" 위에 `#toss-deals` 섹션이 있습니다. `data/toss.json`을 fetch 해서 골드박스와 같은 카드 디자인으로 그립니다.
+
+```json
+{
+  "updated_at": "2026-12-09",
+  "notice": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "price_note": "가격은 토스 앱에서 확인",
+  "products": [
+    { "rank": 1, "name": "상품명", "url": "https://toss.shopping/_m/xxxxxxxx", "image": "assets/toss-1.jpg",
+      "rating": 4.9, "reviews": 29839, "fee": "3%", "price": null, "checked_at": "2026-12-09 14:40" }
+  ]
+}
+```
+
+- 발급: `sharelink.toss.im` 로그인(ws01corp@gmail.com) → 링크 › 추천 링크/상품 조회 → `링크 발급` → 클립보드에 **공정위 문구+상품명+링크**가 복사됩니다. 링크 복사 버튼은 링크 관리에서 다시 누를 수 있습니다(삭제 기능 없음).
+- **토스쇼핑은 웹에 가격을 표시하지 않습니다**(카드·상세·`toss.shopping` 상품 페이지 모두 `앱에서 가격 보기`). 그래서 `price` 는 비우고 `price_note` 로 안내합니다. 가격을 알게 되면 `price` 만 채우면 됩니다.
+- 이미지는 `assets/toss-N.jpg` (300×300 JPEG). 외부 URL 직접 링크 대신 로컬 저장. 상품이 바뀌면 그 상품 사진으로 교체해야 합니다.
