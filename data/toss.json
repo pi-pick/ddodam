@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "store": "토스쇼핑",
   "notice": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "price_note": "가격은 토스 앱에서 확인",
   "products": [
     {
       "rank": 1,
-      "emoji": "💧",
-      "name": "스파클 생수, 무라벨, 500ml, 60병",
+      "emoji": "🍚",
+      "name": "농협안심 탄탄대로쌀, 햅쌀, 상등급, 당일도정, 단일품종, 새청무, 10kg, 1개",
       "price": null,
       "fee": "3%",
-      "rating": 4.9,
-      "reviews": 29839,
-      "url": "https://toss.shopping/_m/dtixYV2f",
-      "product_url": "https://toss.shopping/t/130651143",
+      "rating": 4.6,
+      "reviews": 9510,
+      "url": "https://toss.shopping/_m/VdYlRlOw",
+      "product_url": "https://toss.shopping/t/2693099015",
       "image": "assets/toss-1.jpg",
-      "checked_at": "2026-12-09 14:40"
+      "checked_at": "2026-12-10 07:17"
     },
     {
       "rank": 2,
-      "emoji": "🍙",
-      "name": "3대째 달인 광천김, 4g, 40봉",
+      "emoji": "🐟",
+      "name": "바다안 국내가공 진미채, 200g, 3개",
       "price": null,
       "fee": "3%",
-      "rating": 4.8,
-      "reviews": 4831,
-      "url": "https://toss.shopping/_m/r5csuBK8",
-      "product_url": "https://toss.shopping/t/491278849",
+      "rating": 4.6,
+      "reviews": 2054,
+      "url": "https://toss.shopping/_m/fgymgfzA",
+      "product_url": "https://toss.shopping/t/104117103",
       "image": "assets/toss-2.jpg",
-      "checked_at": "2026-12-09 14:41"
+      "checked_at": "2026-12-10 07:17"
     },
     {
       "rank": 3,
-      "emoji": "🧻",
-      "name": "숨 데일리 화장지, 천연펄프, 3겹, 30m, 30롤, 2팩",
+      "emoji": "🧃",
+      "name": "예진원 국내산 ABC주스, 80ml, 100개",
       "price": null,
       "fee": "3%",
-      "rating": 4.7,
-      "reviews": 7259,
-      "url": "https://toss.shopping/_m/bbiRYh45",
-      "product_url": "https://toss.shopping/t/513983999",
+      "rating": 4.6,
+      "reviews": 11556,
+      "url": "https://toss.shopping/_m/B0iSDF44",
+      "product_url": "https://toss.shopping/t/158457143",
       "image": "assets/toss-3.jpg",
-      "checked_at": "2026-12-09 14:42"
+      "checked_at": "2026-12-10 07:17"
     },
     {
       "rank": 4,
-      "emoji": "🧺",
-      "name": "바덴하임 몽실이 슬라이딩 지퍼백, 소, 20매 + 중, 20매 + 대, 15매 + 특대, 12매, 1세트",
+      "emoji": "💜",
+      "name": "센텔리안24 마데카 크림 타이트 리프팅, 50ml 7p + 15ml 3p, 1세트",
       "price": null,
       "fee": "3%",
       "rating": 4.7,
-      "reviews": 1148,
-      "url": "https://toss.shopping/_m/bb8i8A5p",
-      "product_url": "https://toss.shopping/t/2648756465",
+      "reviews": 1312,
+      "url": "https://toss.shopping/_m/ZVXVhJQc",
+      "product_url": "https://toss.shopping/t/184359457",
       "image": "assets/toss-4.jpg",
-      "checked_at": "2026-12-09 14:43"
+      "checked_at": "2026-12-10 07:17"
     }
   ]
 }
