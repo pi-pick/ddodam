@@ -150,6 +150,7 @@
   .deal-price{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
   .deal-price .now{font-size:1rem;font-weight:850;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
   .deal-price .was{font-size:.72rem;color:var(--muted);text-decoration:line-through}
+  .deal-price .app-only{font-size:.8rem;font-weight:800;color:var(--muted);letter-spacing:-.02em}
   .deal-foot{display:flex;align-items:center;gap:6px;font-size:.7rem;color:var(--muted)}
   .tag{display:inline-flex;font-size:.66rem;font-weight:800;color:var(--brand-ink);background:var(--brand-soft);border-radius:6px;padding:1px 6px}
   .deal-go{flex:none;align-self:center;display:inline-flex;align-items:center;gap:2px;font-size:.74rem;font-weight:800;color:var(--brand-ink);background:var(--brand-soft);padding:8px 10px;border-radius:12px;transition:background .15s,color .15s}
@@ -348,11 +349,30 @@
     </div>
     <p class="sec-sub">스레드 타래에서 소개한 상품을 한곳에 모았어요. 가격·평점은 확인 시각 기준이에요.</p>
     <p class="disclosure"><b>광고</b><span class="notice-mirror">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span></p>
+    <p class="disclosure" id="threads-toss-notice" hidden><b>광고</b><span>이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span></p>
     <ul class="t-list" id="thread-list" aria-busy="true"></ul>
     <div class="t-more" id="archive-wrap" hidden>
       <button type="button" class="btn btn-ghost" style="width:100%" id="archive-btn">지난 수사 기록 보기</button>
     </div>
     <ul class="t-list" id="archive-list" hidden></ul>
+  </section>
+
+  <section class="sec" id="toss-deals" aria-labelledby="toss-title">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Toss Shopping Picks</span>
+        <h2 id="toss-title">🛒 오늘의 토스 특가</h2>
+      </div>
+      <span class="chip" id="toss-chip">불러오는 중</span>
+    </div>
+    <p class="sec-sub">토스쇼핑에서 오늘 많이 담기는 생필품·식품만 골랐어요. 결제는 토스페이로 한 번에 돼요.</p>
+    <p class="disclosure"><b>광고</b><span id="toss-notice">이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span></p>
+    <ul class="deals" id="toss-list" aria-busy="true">
+      <li class="skel" aria-hidden="true"></li>
+      <li class="skel" aria-hidden="true"></li>
+      <li class="skel" aria-hidden="true"></li>
+    </ul>
+    <p class="empty" id="toss-empty">오늘의 토스 특가를 정리하고 있어요. 잠시 뒤 다시 확인해 주세요.</p>
   </section>
 
   <section class="sec reveal" aria-labelledby="verdict-title">
@@ -703,12 +723,75 @@
   }
   load();
 
+  /* ---------- 🛒 오늘의 토스 특가 (data/toss.json, 토스쇼핑 쉐어링크) ---------- */
+  function isTossProduct(p) {
+    return p && typeof p.name === "string" && p.name.trim() &&
+      typeof p.url === "string" && /^https:\/\/toss\.shopping\/_m\//.test(p.url);
+  }
+  function tossRow(p) {
+    var li = document.createElement("li");
+    var a = el("a", "deal");
+    a.href = p.url; a.target = "_blank"; a.rel = "noopener noreferrer sponsored";
+    a.setAttribute("aria-label", p.name + " — 토스쇼핑에서 보기 (새 창)");
+    a.setAttribute("data-track", "toss-deal");
+    a.appendChild(media({ image: p.image, emoji: p.emoji || "🛒" }, "thumb", 152));
+    var main = el("span", "deal-main");
+    main.appendChild(el("span", "deal-name", p.name));
+    var pr = el("span", "deal-price");
+    if (Number(p.price) > 0) {
+      pr.appendChild(el("span", "now", won(p.price)));
+      if (Number(p.original_price) > Number(p.price)) pr.appendChild(el("span", "was", won(p.original_price)));
+    } else {
+      pr.appendChild(el("span", "app-only", p.price_note || "가격은 토스 앱에서 확인"));
+    }
+    main.appendChild(pr);
+    var foot = el("span", "deal-foot");
+    var r = Number(p.rating);
+    if (isFinite(r) && r > 0) { var rt = el("span", "rating"); rt.innerHTML = STAR; rt.appendChild(document.createTextNode(r.toFixed(1))); foot.appendChild(rt); }
+    if (p.reviews) foot.appendChild(el("span", null, "리뷰 " + num(p.reviews)));
+    if (p.fee) foot.appendChild(el("span", "tag", "쉐어링크 " + p.fee));
+    main.appendChild(foot);
+    a.appendChild(main);
+    var go = el("span", "deal-go"); go.innerHTML = "보기" + ARROW; go.setAttribute("aria-hidden", "true");
+    a.appendChild(go);
+    li.appendChild(a);
+    return li;
+  }
+  function loadToss() {
+    var list = document.getElementById("toss-list"), sec = document.getElementById("toss-deals");
+    if (!list || !sec) return;
+    var empty = document.getElementById("toss-empty");
+    function fail() {
+      list.innerHTML = ""; list.setAttribute("aria-busy", "false");
+      list.hidden = true; empty.style.display = "block"; setText("toss-chip", "준비 중");
+    }
+    getJSON("./data/toss.json").then(function (data) {
+      if (data && data.notice) setText("toss-notice", data.notice);
+      var note = (data && data.price_note) || "가격은 토스 앱에서 확인";
+      var items = (data && Array.isArray(data.products) ? data.products : []).filter(isTossProduct).map(function (p) {
+        if (!(Number(p.price) > 0) && !p.price_note) p.price_note = note;
+        return p;
+      });
+      items.sort(function (a, b) { return (Number(a.rank) || 99) - (Number(b.rank) || 99); });
+      list.innerHTML = ""; list.setAttribute("aria-busy", "false");
+      if (!items.length) { fail(); return; }
+      items.forEach(function (p) { list.appendChild(tossRow(p)); });
+      list.hidden = false; empty.style.display = "none";
+      var d = formatDate(data && data.updated_at);
+      setText("toss-chip", (d ? d + " 기준 " : "") + items.length + "종");
+    }).catch(fail);
+  }
+  loadToss();
+
 
   /* ---------- 🔍 스레드 수사 기록 (data/threads.json, newest first) ---------- */
   var KST = 9 * 3600 * 1000, DAY = 24 * 3600 * 1000;
+  /* 쿠팡 파트너스 + 토스쇼핑 쉐어링크 링크를 모두 허용 */
+  var SHOP_LINK_RE = /^(https:\/\/link\.coupang\.com\/a\/|https:\/\/toss\.shopping\/_m\/)/;
+  function shopName(u) { return /^https:\/\/toss\.shopping\//.test(String(u || "")) ? "토스쇼핑" : "쿠팡"; }
   function kstToday() { var d = new Date(Date.now() + KST); return Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()); }
   function dateVal(s) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(s || "")); return m ? Date.UTC(+m[1], +m[2] - 1, +m[3]) : NaN; }
-  function isThreadProduct(p) { return p && typeof p.name === "string" && p.name.trim() && typeof p.link === "string" && /^https:\/\/link\.coupang\.com\/a\//.test(p.link); }
+  function isThreadProduct(p) { return p && typeof p.name === "string" && p.name.trim() && typeof p.link === "string" && SHOP_LINK_RE.test(p.link); }
   function isCard(c) { return c && /^t-\d{8}-\d+$/.test(String(c.id || "")) && !isNaN(dateVal(c.date)) && typeof c.title === "string" && Array.isArray(c.products) && c.products.filter(isThreadProduct).length; }
   var STAR = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg>';
   var EXT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
@@ -717,7 +800,7 @@
     var li = el("li", "t-prod" + (p.soldout ? " soldout" : ""));
     var a = el("a");
     a.href = p.link; a.target = "_blank"; a.rel = "noopener noreferrer sponsored";
-    a.setAttribute("aria-label", p.name + (p.soldout ? " (품절)" : "") + " — 쿠팡에서 보기 (새 창)");
+    a.setAttribute("aria-label", p.name + (p.soldout ? " (품절)" : "") + " — " + shopName(p.link) + "에서 보기 (새 창)");
     a.setAttribute("data-track", card.id);
     a.appendChild(media({ image: p.image, emoji: "🛒" }, "thumb", 136));
     var main = el("span", "deal-main");
@@ -791,6 +874,9 @@
       var older = cards.length - recent.length;
       list.innerHTML = ""; list.setAttribute("aria-busy", "false");
       recent.forEach(function (c) { list.appendChild(threadCard(c, today - dateVal(c.date) < DAY)); });
+      if (recent.some(function (c) { return c.products.some(function (p) { return isThreadProduct(p) && /^https:\/\/toss\.shopping\//.test(p.link); }); })) {
+        var tn = document.getElementById("threads-toss-notice"); if (tn) tn.hidden = false;
+      }
       if (recent.length) { sec.hidden = false; setText("threads-chip", "최근 5일 · " + recent.length + "건"); }
       var wrap = document.getElementById("archive-wrap");
       getJSON("./data/threads-archive.json")
@@ -810,6 +896,9 @@
         var old = asCards(res[1]).filter(function (c) { return today - dateVal(c.date) > 4 * DAY; }).concat(asCards(res[0]));
         list.innerHTML = "";
         old.forEach(function (c) { list.appendChild(threadCard(c, false)); });
+        if (old.some(function (c) { return c.products.some(function (p) { return isThreadProduct(p) && /^https:\/\/toss\.shopping\//.test(p.link); }); })) {
+          var tn = document.getElementById("threads-toss-notice"); if (tn) tn.hidden = false;
+        }
         list.hidden = !old.length;
         document.getElementById("archive-wrap").hidden = true;
         if (!old.length) { var n = el("p", "t-archive-note", "아직 지난 수사 기록이 없어요."); list.parentNode.insertBefore(n, list); }

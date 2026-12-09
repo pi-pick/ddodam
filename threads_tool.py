@@ -31,11 +31,11 @@
     "products": [                   # 1~3개
       {
         "name": "상품명",
-        "price": 12900,             # 일반판매가 (쿠폰가 아님)
+        "price": 12900,             # 일반판매가 (쿠폰가 아님). 토스쇼핑 링크는 가격 미노출 시 생략 가능
         "rating": 4.8,
         "reviews": 3210,
         "checked_at": "2026-12-03 11:52",
-        "link": "https://link.coupang.com/a/xxxx",
+        "link": "https://link.coupang.com/a/xxxx",   # 또는 토스쇼핑 쉐어링크 https://toss.shopping/_m/xxxx
         "image": "https://... 상품 이미지 주소",
         "soldout": false            # 선택. 품절이면 true → 카드에 '품절' 표시
       }
@@ -62,7 +62,8 @@ PAGE = "https://pi-pick.github.io/ddodam/"
 ID_RE = re.compile(r"^t-(\d{8})-(\d+)$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 CHECKED_RE = re.compile(r"^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$")
-LINK_RE = re.compile(r"^https://link\.coupang\.com/a/[A-Za-z0-9]+$")
+LINK_RE = re.compile(r"^(https://link\.coupang\.com/a/[A-Za-z0-9]+|https://toss\.shopping/_m/[A-Za-z0-9]+)$")
+TOSS_LINK_RE = re.compile(r"^https://toss\.shopping/_m/[A-Za-z0-9]+$")
 THREAD_RE = re.compile(r"^https://(www\.)?threads\.(net|com)/")
 IMAGE_RE = re.compile(r"^(https://\S+|(\./)?assets/[A-Za-z0-9._/-]+\.(jpg|jpeg|png|webp))$", re.I)
 # 건강기능식품·의료기기는 등록 금지 (발행 규칙 2번)
@@ -134,8 +135,12 @@ def validate(card: dict, where: str = "카드") -> list[str]:
         if hit:
             errs.append(f"{w}: 건강기능식품·의료기기로 보이는 상품은 등록할 수 없습니다 (키워드: {', '.join(hit)}).")
         if not LINK_RE.match(str(p.get("link", ""))):
-            errs.append(f"{w}: link 는 쿠팡 파트너스 단축 링크(https://link.coupang.com/a/...)여야 합니다.")
-        if not isinstance(p.get("price"), int) or p["price"] <= 0:
+            errs.append(f"{w}: link 는 쿠팡 파트너스 단축 링크(https://link.coupang.com/a/...) 또는 토스쇼핑 쉐어링크(https://toss.shopping/_m/...)여야 합니다.")
+        if isinstance(p.get("price"), int) and p["price"] > 0:
+            pass
+        elif TOSS_LINK_RE.match(str(p.get("link", ""))):
+            pass  # 토스쇼핑은 웹에 가격을 노출하지 않아 price 를 비워 둘 수 있음(카드에는 '가격은 토스 앱에서 확인')
+        else:
             errs.append(f"{w}: price 는 일반판매가(원, 정수)여야 합니다.")
         r = p.get("rating")
         if not isinstance(r, (int, float)) or not 0 < r <= 5:
