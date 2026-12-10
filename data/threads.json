@@ -1,5 +1,32 @@
 [
  {
+  "id": "t-20261210-1",
+  "date": "2026-12-10",
+  "slot": "12시",
+  "title": "퇴근길 차 안에서 잠깐 쉬기 좋은 차량용 목쿠션 2종",
+  "thread_url": "",
+  "products": [
+   {
+    "name": "메이튼 차량용 프리미엄 목쿠션, 블랙, 2개",
+    "price": 12500,
+    "rating": 4.6,
+    "reviews": 11984,
+    "checked_at": "2026-12-10 11:35",
+    "link": "https://link.coupang.com/a/jmfVdPGzaS",
+    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2365059418899301-a5d4be7b-5339-4f92-8283-80c66acd897b.jpg"
+   },
+   {
+    "name": "벤오토 베리어 차량용 메모리폼 목쿠션, 딥블랙, 1개",
+    "price": 17300,
+    "rating": 4.5,
+    "reviews": 1992,
+    "checked_at": "2026-12-10 11:41",
+    "link": "https://link.coupang.com/a/jmfXmPrfxs",
+    "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/ddqzmohf/a1760b58958d4d2381d413103dcb447a.jpg"
+   }
+  ]
+ },
+ {
   "id": "t-20261209-3",
   "date": "2026-12-09",
   "slot": "21시",
