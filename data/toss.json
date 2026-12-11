@@ -1,60 +1,56 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "store": "토스쇼핑",
   "notice": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "price_note": "가격은 토스 앱에서 확인",
   "products": [
     {
       "rank": 1,
-      "emoji": "🕯️",
-      "name": "수뜰리에 퍼퓸 고체 탈취제, 밤쉘향, 310g, 2개",
+      "emoji": "🥩",
+      "name": "맛춤상회 토시살, 200g, 2팩 + 안창살, 200g, 3팩",
       "price": null,
       "fee": "3%",
-      "rating": 4.7,
-      "reviews": 25554,
-      "url": "https://toss.shopping/_m/tnSBZpVf",
-      "product_url": "https://toss.shopping/t/2665318515",
+      "rating": 4.5,
+      "reviews": 5871,
+      "url": "https://toss.shopping/_m/BjAYRozp",
       "image": "assets/toss-1.jpg",
-      "checked_at": "2026-12-11 07:22"
+      "checked_at": "2026-12-12 07:12"
     },
     {
       "rank": 2,
       "emoji": "🍲",
-      "name": "대한민국농수산 착한감자탕, 3kg, 1개",
-      "price": null,
-      "fee": "3%",
-      "rating": 4.4,
-      "reviews": 23817,
-      "url": "https://toss.shopping/_m/jdTyFoq7",
-      "product_url": "https://toss.shopping/t/1646773443",
-      "image": "assets/toss-2.jpg",
-      "checked_at": "2026-12-11 07:22"
-    },
-    {
-      "rank": 3,
-      "emoji": "🥝",
-      "name": "프로프룻 국내산 골드키위, 특대과, 2kg, 1박스",
-      "price": null,
-      "fee": "3%",
-      "rating": 4.2,
-      "reviews": 3400,
-      "url": "https://toss.shopping/_m/7JNbPgop",
-      "product_url": "https://toss.shopping/t/2701559671",
-      "image": "assets/toss-3.jpg",
-      "checked_at": "2026-12-11 07:22"
-    },
-    {
-      "rank": 4,
-      "emoji": "🍚",
-      "name": "밥클럽 아침밥, 210g, 36개",
+      "name": "교동 사골곰탕, 500g, 18개",
       "price": null,
       "fee": "3%",
       "rating": 4.6,
-      "reviews": 5585,
-      "url": "https://toss.shopping/_m/vtpvGd8D",
-      "product_url": "https://toss.shopping/t/481408289",
+      "reviews": 3753,
+      "url": "https://toss.shopping/_m/hZ2rAwjy",
+      "image": "assets/toss-2.jpg",
+      "checked_at": "2026-12-12 07:12"
+    },
+    {
+      "rank": 3,
+      "emoji": "💧",
+      "name": "에브리워터 무라벨, 2L, 12개",
+      "price": null,
+      "fee": "3%",
+      "rating": 4.7,
+      "reviews": 7826,
+      "url": "https://toss.shopping/_m/xM0SEuMA",
+      "image": "assets/toss-3.jpg",
+      "checked_at": "2026-12-12 07:12"
+    },
+    {
+      "rank": 4,
+      "emoji": "🍓",
+      "name": "배스킨라빈스 베리베리 스트로베리 우유 190ml, 24개",
+      "price": null,
+      "fee": "3%",
+      "rating": 4.7,
+      "reviews": 5160,
+      "url": "https://toss.shopping/_m/Vz2cge5C",
       "image": "assets/toss-4.jpg",
-      "checked_at": "2026-12-11 07:22"
+      "checked_at": "2026-12-12 07:12"
     }
   ]
 }
