@@ -1,5 +1,32 @@
 [
   {
+    "id": "t-20261212-3",
+    "date": "2026-12-12",
+    "slot": "21시",
+    "title": "12월 밤, 침대는 전기요 소파는 무선 전기담요",
+    "thread_url": "https://www.threads.com/@pi_ddodam",
+    "products": [
+      {
+        "name": "HanilMedical 탄소열선 고급 전기요 HL-D205(25), 북극곰, M(100×180cm)",
+        "price": 27900,
+        "rating": 4.5,
+        "reviews": 80324,
+        "checked_at": "2026-12-12 13:55",
+        "link": "https://link.coupang.com/a/jpJHrUd7JY",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/213045621520415-179662fb-0af6-47d8-8b45-f87ce362a55b.jpg"
+      },
+      {
+        "name": "무선 휴대용 극세사 전기담요 1인용 USB, 80×150cm, 다크그레이",
+        "price": 16900,
+        "rating": 4.5,
+        "reviews": 1597,
+        "checked_at": "2026-12-12 20:55",
+        "link": "https://link.coupang.com/a/jqdIfxko68",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5f68/ca67a3069aa508e269f000ae67adf69f65ace0ce1be0ce514126b650151e.png"
+      }
+    ]
+  },
+  {
     "id": "t-20261212-2",
     "date": "2026-12-12",
     "slot": "14시",
