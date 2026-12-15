@@ -1,5 +1,34 @@
 [
   {
+    "id": "t-20261215-2",
+    "date": "2026-12-15",
+    "slot": "14시",
+    "title": "마흔이 코앞인데 이제야 안 것",
+    "thread_url": "https://www.threads.com/@pi_ddodam/post/Dg9OaeZEY3q",
+    "products": [
+      {
+        "name": "아카페라 심플리 디카페인 아메리카노 무라벨, 400ml, 20개",
+        "price": 21510,
+        "rating": 5.0,
+        "reviews": 9999,
+        "checked_at": "2026-12-15 13:58",
+        "link": "https://link.coupang.com/a/juIv3qzStE",
+        "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/35187806279173-0ffcdb04-fc55-4dc0-b8b0-5a88691c9fae.jpg",
+        "soldout": false
+      },
+      {
+        "name": "일리 디카프 디카페인 캡슐커피, 6.7g, 21개입, 1개",
+        "price": 9050,
+        "rating": 5.0,
+        "reviews": 9999,
+        "checked_at": "2026-12-15 14:00",
+        "link": "https://link.coupang.com/a/juIyjhQKsu",
+        "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/ccc2/034717ca3cd514681c27f00c27cae29de2cc6ec1be586353e60fe1e5fb56.jpg",
+        "soldout": false
+      }
+    ]
+  },
+  {
     "id": "t-20261215-1",
     "date": "2026-12-15",
     "slot": "12시",
