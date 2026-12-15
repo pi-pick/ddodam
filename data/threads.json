@@ -1,5 +1,34 @@
 [
   {
+    "id": "t-20261215-1",
+    "date": "2026-12-15",
+    "slot": "12시",
+    "title": "매형이 또 사고 쳤는데, 누나는 애 때문에 참는다고 한다",
+    "thread_url": "https://www.threads.com/@pi_ddodam/post/Dg9ArpTEUQQ",
+    "products": [
+      {
+        "name": "모트모트 태스크 매니저 16WEEKS 프로젝트 플래너, 화이트, 2개",
+        "price": 9990,
+        "rating": 4.5,
+        "reviews": 374,
+        "checked_at": "2026-12-15 11:57",
+        "link": "https://link.coupang.com/a/juzTWJ38lU",
+        "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2024/07/29/18/9/ef666b02-305c-4777-a73f-30cfeff4279d.png",
+        "soldout": false
+      },
+      {
+        "name": "양키캔들 클래식, 블랙체리, 623.7g, 1개",
+        "price": 15730,
+        "rating": 4.5,
+        "reviews": 9999,
+        "checked_at": "2026-12-15 11:58",
+        "link": "https://link.coupang.com/a/juzWI3xK7U",
+        "image": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/82502392635342-33e27f0f-2ada-4f30-b38d-a15c61fe43ef.jpg",
+        "soldout": false
+      }
+    ]
+  },
+  {
     "id": "t-20261214-3",
     "date": "2026-12-14",
     "slot": "21시",
