@@ -90,7 +90,7 @@ Settings → Pages → Source: *Deploy from a branch*, Branch: `main` / `/ (root
 7. 1~4번 글 발행 → 5번 클릭 유도글 발행 (쿠팡 링크 금지, 카드 주소 `pi-pick.github.io/ddodam/#<id>`는 가능, 1~3문장, 카드 제목과 같은 이름)
 
 카드 형식과 명령어는 `threads_tool.py` 맨 위 설명을 보세요.
-- `check`: 전체 검증 / `archive`: 5일 지난 카드를 `data/threads-archive.json`으로 이동
+- `check`: 전체 검증 / `archive`: 5일 지난 카드를 `data/threads-archive.json`으로 이동 (`--id <카드ID>`를 주면 나이와 상관없이 그 카드만 이동)
 - `stale`: 7일 지나 다시 실측할 상품 목록 / `update`: 재실측 가격·평점·리뷰·품절(`--soldout`) 반영
 - 상품 `link` 는 쿠팡(`https://link.coupang.com/a/…`) 또는 토스쇼핑 쉐어링크(`https://toss.shopping/_m/…`). 토스쇼핑은 웹에 가격을 노출하지 않아 토스 링크 상품은 `price` 를 비워도 됩니다.
 

@@ -106,35 +106,6 @@
     ]
   },
   {
-    "id": "t-20261214-2",
-    "date": "2026-12-14",
-    "slot": "14시",
-    "title": "요즘 가게들이 다 예민해진 것 같은데, 나만 이런가",
-    "thread_url": "https://www.threads.com/@pi_ddodam",
-    "products": [
-      {
-        "name": "이디야 더 진한 스페셜 골드블렌드 커피믹스, 12g, 100개입, 1개",
-        "price": 12930,
-        "rating": 5.0,
-        "reviews": 1948,
-        "checked_at": "2026-12-14 13:55",
-        "link": "https://link.coupang.com/a/js3mriJtdY",
-        "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2026/06/24/11/3/b8488f0d-9ea2-4b22-a430-7cccd5da01e3.png",
-        "soldout": false
-      },
-      {
-        "name": "맥스웰하우스 오리지날 커피믹스, 11.8g, 100개입, 1개",
-        "price": 11750,
-        "rating": 5.0,
-        "reviews": 75288,
-        "checked_at": "2026-12-14 13:56",
-        "link": "https://link.coupang.com/a/js3qc7IE0q",
-        "image": "https://thumbnail5.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/e5bb/dd65e363a85578135b1447ba6c1782a4a2ed904c99c9000399ad2c3f027a.jpg",
-        "soldout": false
-      }
-    ]
-  },
-  {
     "id": "t-20261214-1",
     "date": "2026-12-14",
     "slot": "12시",

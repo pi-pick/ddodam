@@ -12,6 +12,8 @@
 
   # 3) 5일 지난 카드를 data/threads-archive.json 으로 이동
   python3 threads_tool.py archive
+  # 3-1) 나이와 상관없이 특정 카드만 아카이브 (게시 실패·보류 정리 등)
+  python3 threads_tool.py archive --id t-20261214-2
 
   # 4) 7일 지나 가격을 다시 실측해야 하는 상품 목록
   python3 threads_tool.py stale
@@ -198,12 +200,27 @@ def card_date(c: dict) -> datetime:
     return datetime.strptime(c["date"], "%Y-%m-%d").replace(tzinfo=KST)
 
 
-def cmd_archive(_: argparse.Namespace) -> int:
+def cmd_archive(a: argparse.Namespace) -> int:
     today = now_kst().replace(hour=0, minute=0, second=0, microsecond=0)
     cards, old = load(DATA), load(ARCHIVE)
-    keep, move = [], []
+    ids = list(getattr(a, "id", None) or [])
+    keep, move, found = [], [], set()
     for c in cards:
-        (move if (today - card_date(c)).days >= RECENT_DAYS else keep).append(c)
+        cid = c.get("id")
+        if ids:
+            # 특정 카드만: 나이와 상관없이 지정한 카드를 옮긴다.
+            if cid in ids:
+                found.add(cid)
+                move.append(c)
+            else:
+                keep.append(c)
+        elif (today - card_date(c)).days >= RECENT_DAYS:
+            move.append(c)
+        else:
+            keep.append(c)
+    missing = [i for i in ids if i not in found]
+    if missing:
+        die(f"data/threads.json 에 없는 id 입니다: {', '.join(missing)}")
     if not move:
         print("[OK] 옮길 카드가 없습니다.")
         return 0
@@ -270,7 +287,9 @@ def main() -> int:
     s.add_argument("--input", required=True, help="카드 1개가 담긴 JSON 파일")
     s.set_defaults(fn=cmd_add)
     sub.add_parser("check", help="전체 검증").set_defaults(fn=cmd_check)
-    sub.add_parser("archive", help="14일 지난 카드를 archive 로 이동").set_defaults(fn=cmd_archive)
+    ar = sub.add_parser("archive", help="5일 지난 카드를 archive 로 이동 (--id 로 특정 카드만)")
+    ar.add_argument("--id", action="append", help="이 카드만 아카이브 (여러 번 지정 가능). 생략하면 5일 지난 카드를 모두 이동")
+    ar.set_defaults(fn=cmd_archive)
     sub.add_parser("stale", help="7일 지나 재실측할 상품 목록").set_defaults(fn=cmd_stale)
     u = sub.add_parser("update", help="재실측 결과 반영")
     u.add_argument("--id", required=True)
