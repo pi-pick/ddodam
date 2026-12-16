@@ -1,5 +1,34 @@
 [
   {
+    "id": "t-20261216-2",
+    "date": "2026-12-16",
+    "slot": "14시",
+    "title": "27살, 본가 살이 두 달 만에 새벽 3시 귀가로 싸웠다",
+    "thread_url": "https://www.threads.com/@pi_ddodam/post/Dg_zEE-kfCX",
+    "products": [
+      {
+        "name": "하루온 붙이는 핫팩 50g 10개입, 3개",
+        "price": 11380,
+        "rating": 4.5,
+        "reviews": 9999,
+        "checked_at": "2026-12-16 14:00",
+        "link": "https://link.coupang.com/a/jwnoM5vsoS",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2903529421943-21125d8f-c224-462a-989f-78d3b690c1f7.jpg",
+        "soldout": false
+      },
+      {
+        "name": "르까프 방한 스트링 S 넥워머 LE6O003BLK, 블랙, 2개",
+        "price": 17900,
+        "rating": 5,
+        "reviews": 331,
+        "checked_at": "2026-12-16 14:00",
+        "link": "https://link.coupang.com/a/jwnkmhYuIu",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/345857640968272-397053a2-562c-4392-8eda-945fc935dd56.jpg",
+        "soldout": false
+      }
+    ]
+  },
+  {
     "id": "t-20261216-1",
     "date": "2026-12-16",
     "slot": "12시",
