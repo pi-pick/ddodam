@@ -1,5 +1,34 @@
 [
   {
+    "id": "t-20261216-1",
+    "date": "2026-12-16",
+    "slot": "12시",
+    "title": "배달 42만·택시 28만, 월급 3분의 1이 길바닥에 깔렸다",
+    "thread_url": "https://www.threads.com/@pi_ddodam/post/Dg_lqrYkYn8",
+    "products": [
+      {
+        "name": "Sistema 시스테마 To Go 모듈러 분리형 2단 런치박스 도시락통 밀폐용기 3개입 세트, 1세트, 민티틸(2)+오션블루(1), 1L",
+        "price": 19900,
+        "rating": 4.5,
+        "reviews": 137,
+        "checked_at": "2026-12-16 11:57",
+        "link": "https://link.coupang.com/a/jweUATQ43o",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/267160419244378-f9ddf66a-3eff-4d9e-a031-44cd8eb9d780.jpg",
+        "soldout": false
+      },
+      {
+        "name": "해맑음 the통큰 푸짐한 동태탕 900g + 소스 150g 세트 (냉동), 1세트",
+        "price": 11190,
+        "rating": 4.5,
+        "reviews": 4008,
+        "checked_at": "2026-12-16 11:57",
+        "link": "https://link.coupang.com/a/jweWHmtBoO",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/173052142194845-55fc3128-11a1-45f2-856e-2268c512975d.jpg",
+        "soldout": false
+      }
+    ]
+  },
+  {
     "id": "t-20261215-3",
     "date": "2026-12-15",
     "slot": "21시",
@@ -275,59 +304,6 @@
         "checked_at": "2026-12-12 11:57",
         "link": "https://link.coupang.com/a/jpBhnWxSbQ",
         "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/397709010914356-c191752e-b85f-4111-ba04-fd890d6db41a.jpg"
-      }
-    ]
-  },
-  {
-    "id": "t-20261211-3",
-    "date": "2026-12-11",
-    "slot": "21시",
-    "title": "보일러 대신 앉은 자리만 따뜻하게 — 겨울 국소난방",
-    "thread_url": "https://www.threads.com/@pi_ddodam/post/Dgz0339kUFv",
-    "products": [
-      {
-        "name": "모던 밍크 극세사 담요, 카페모카, 190x230cm, 1개",
-        "rating": 4.4,
-        "reviews": 99,
-        "checked_at": "2026-12-11 22:22",
-        "link": "https://toss.shopping/_m/dN4cad2C",
-        "image": "https://resources-fe.toss.im/image-optimize/width=2400,quality=90/https%3A%2F%2Fshopping.toss.im%2Flive%2Ftemp%2F2025-12-08%2Fad42ff14-2d79-4818-ab39-61c4c7bc25cc.jpeg"
-      }
-    ]
-  },
-  {
-    "id": "t-20261211-2",
-    "date": "2026-12-11",
-    "slot": "14시",
-    "title": "지친 하루 끝 나만의 시간 채워주는 홈케어",
-    "thread_url": "https://www.threads.com/@pi_ddodam/post/Dgy6unEEe2l",
-    "products": [
-      {
-        "name": "닥터지 블랙 스네일 크림 듀오, 50ml, 2개",
-        "price": 19600,
-        "rating": 4.8,
-        "reviews": 97023,
-        "checked_at": "2026-12-11 13:57",
-        "link": "https://link.coupang.com/a/jn4D6b2GaG",
-        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/960622607242038-cf8f72da-4fcf-4e68-ab18-404cd389eb16.jpg"
-      }
-    ]
-  },
-  {
-    "id": "t-20261211-1",
-    "date": "2026-12-11",
-    "slot": "12시",
-    "title": "육아휴직 중 밤공부할 때 목 부담 줄여주는 독서대",
-    "thread_url": "https://www.threads.com/@pi_ddodam/post/DgysPOdkcNe",
-    "products": [
-      {
-        "name": "알파 103 독서대, 메이플",
-        "price": 17100,
-        "rating": 4.8,
-        "reviews": 10763,
-        "checked_at": "2026-12-11 11:44",
-        "link": "https://link.coupang.com/a/jnVtGqbow8",
-        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1741621004597676-56f19024-d15a-48a4-926d-7783512ae23b.jpg"
       }
     ]
   }
