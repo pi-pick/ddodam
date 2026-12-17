@@ -1,5 +1,34 @@
 [
   {
+    "id": "t-20261217-3",
+    "date": "2026-12-17",
+    "slot": "21시",
+    "title": "크리스마스 예약은 끝났다 — 담을 것만 사서 집에서 플래터",
+    "thread_url": "https://www.threads.com/@pi_ddodam/post/DhDH0gxkUyc",
+    "products": [
+      {
+        "name": "코코라 올레즈 치즈 초코 크래커, 10g, 120개",
+        "price": 13000,
+        "rating": 4.5,
+        "reviews": 403,
+        "checked_at": "2026-12-17 20:54",
+        "link": "https://link.coupang.com/a/jywdoRLHyK",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/59174978293194-b4a841d1-537c-4f14-b001-5774687db719.jpg",
+        "soldout": false
+      },
+      {
+        "name": "빙그레 프로틴 스트링 치즈, 20g, 10개입, 1개",
+        "price": 8980,
+        "rating": 5.0,
+        "reviews": 4118,
+        "checked_at": "2026-12-17 20:54",
+        "link": "https://link.coupang.com/a/jywgI7T5Bk",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2022/05/16/17/5/0cc32ea7-5b6e-4d2e-ac7a-b517bf3e0b28.jpg",
+        "soldout": false
+      }
+    ]
+  },
+  {
     "id": "t-20261217-2",
     "date": "2026-12-17",
     "slot": "14시",
