@@ -1,5 +1,34 @@
 [
   {
+    "id": "t-20261217-2",
+    "date": "2026-12-17",
+    "slot": "14시",
+    "title": "힘든 날 남편이 건넨 말은 '현실을 살아' 한마디",
+    "thread_url": "https://www.threads.com/@pi_ddodam/post/DhCXeiekbNK",
+    "products": [
+      {
+        "name": "녹차원 차오름 레몬생강차, 1kg, 1개입, 2개",
+        "price": 13300,
+        "rating": 4.5,
+        "reviews": 3618,
+        "checked_at": "2026-12-17 13:52",
+        "link": "https://link.coupang.com/a/jx1ZmrSmQ0",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/99474581885175-f5be9f63-9087-47fa-a524-0e35cf04ca24.jpg",
+        "soldout": false
+      },
+      {
+        "name": "설성목장 무항생제 한우 1등급 이상 목심 샤브샤브용 (냉동), 300g, 1팩",
+        "price": 15900,
+        "rating": 4.5,
+        "reviews": 9514,
+        "checked_at": "2026-12-17 13:52",
+        "link": "https://link.coupang.com/a/jx101HTkv6",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/3554833522874091-9df5114e-24c8-43ce-9cd0-a791c64575a0.jpg",
+        "soldout": false
+      }
+    ]
+  },
+  {
     "id": "t-20261217-1",
     "date": "2026-12-17",
     "slot": "12시",
