@@ -1,5 +1,34 @@
 [
   {
+    "id": "t-20261218-2",
+    "date": "2026-12-18",
+    "slot": "14시",
+    "title": "수영 같이 배우자더니 — '카드 10만 원 썼으니 현금 15만 원 주세요'",
+    "thread_url": "https://www.threads.com/@pi_ddodam/post/DhE8tI7EQXv",
+    "products": [
+      {
+        "name": "오슬로 아웃백 트래블 텀블러, 아이보리, 900ml, 1개",
+        "price": 29000,
+        "rating": 5.0,
+        "reviews": 9999,
+        "checked_at": "2026-12-18 13:58",
+        "link": "https://link.coupang.com/a/jzHfi0vrIO",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/2620613081824479-801ebbd2-fb01-4e44-a8d4-3cc791d7e9a7.jpg",
+        "soldout": false
+      },
+      {
+        "name": "파워에이드 마운틴 블라스트, 600ml, 20개",
+        "price": 20030,
+        "rating": 5.0,
+        "reviews": 9999,
+        "checked_at": "2026-12-18 13:58",
+        "link": "https://link.coupang.com/a/jzHgbWSyzs",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/36145048252261-5d1ae7f2-d59b-4194-baef-461793e3195b.jpg",
+        "soldout": false
+      }
+    ]
+  },
+  {
     "id": "t-20261218-1",
     "date": "2026-12-18",
     "slot": "12시",
