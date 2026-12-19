@@ -1,5 +1,34 @@
 [
   {
+    "id": "t-20261219-1",
+    "date": "2026-12-19",
+    "slot": "21시",
+    "title": "동료는 2년마다 폰을 바꾼다, 나는 4년째 같은 폰을 쓴다",
+    "thread_url": "https://www.threads.com/@pi_ddodam/post/DhIRU3-EYYf",
+    "products": [
+      {
+        "name": "스마텍 PD 20W 고속 충전 케이블 일체형 보조배터리 10000mAh C type, 민트, STPB-CFB1",
+        "price": 15400,
+        "rating": 5.0,
+        "reviews": 367,
+        "checked_at": "2026-12-19 20:51",
+        "link": "https://link.coupang.com/a/jBP0mgFLHg",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/272533953703633-3d8d29b1-bb14-40d0-b158-4813e0a0ec9e.jpg",
+        "soldout": false
+      },
+      {
+        "name": "스톤스틸 1+1+1 스톤스틸 지문방지 무광 TPU 풀커버 액정 방탄 필름, 3개",
+        "price": 7980,
+        "rating": 4.5,
+        "reviews": 9999,
+        "checked_at": "2026-12-19 20:52",
+        "link": "https://link.coupang.com/a/jBP1zlzFLg",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/74c8/dc05604eaf625f8d9da8fc065f5da2dad1dbb0e8628c2ba7ee11c1a77494.jpg",
+        "soldout": false
+      }
+    ]
+  },
+  {
     "id": "t-20261218-3",
     "date": "2026-12-18",
     "slot": "21시",
@@ -333,64 +362,6 @@
         "checked_at": "2026-12-15 11:58",
         "link": "https://link.coupang.com/a/juzWI3xK7U",
         "image": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/82502392635342-33e27f0f-2ada-4f30-b38d-a15c61fe43ef.jpg",
-        "soldout": false
-      }
-    ]
-  },
-  {
-    "id": "t-20261214-3",
-    "date": "2026-12-14",
-    "slot": "21시",
-    "title": "12월 아침, 머리 말리다 하루를 잃는 이유",
-    "thread_url": "https://www.threads.com/@pi_ddodam/post/Dg7ZU13EXCn",
-    "products": [
-      {
-        "name": "블라우풍트 전문가용 6step 풍속조절 초고출력 헤어드라이기 2400W, BLP-HD2500K, 블랙",
-        "price": 19700,
-        "rating": 4.5,
-        "reviews": 21580,
-        "checked_at": "2026-12-14 20:54",
-        "link": "https://link.coupang.com/a/jtxoT71sfA",
-        "image": "https://thumbnail13.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2025/02/06/16/9/1580b999-d6d1-45d3-bbda-79c37731c2ad.jpg",
-        "soldout": false
-      },
-      {
-        "name": "홈플래닛 퀄컴 공식인증 QC3.0 36W 2포트 고속충전기 (18W+18W 동시 사용), 화이트, 1개",
-        "price": 7990,
-        "rating": 4.5,
-        "reviews": 9999,
-        "checked_at": "2026-12-14 20:56",
-        "link": "https://link.coupang.com/a/jtxrSwb1V1",
-        "image": "https://thumbnail4.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/12171492194183897-354f40d9-97e8-4715-8d62-88f290b3a16c.jpg",
-        "soldout": false
-      }
-    ]
-  },
-  {
-    "id": "t-20261214-1",
-    "date": "2026-12-14",
-    "slot": "12시",
-    "title": "아버지가 남긴 밭을 팔자는 아내, 내가 미련한 건가",
-    "thread_url": "https://www.threads.com/@pi_ddodam/post/Dg6b24ckcio",
-    "products": [
-      {
-        "name": "윌리브 국산 304스텐 수저세트, 스마트샤틴, 숟가락 + 젓가락, 4세트",
-        "price": 8190,
-        "rating": 4.7,
-        "reviews": 3279,
-        "checked_at": "2026-12-14 11:58",
-        "link": "https://link.coupang.com/a/jsUMSI6IzA",
-        "image": "https://t2a.coupangcdn.com/thumbnails/remote/212x212ex/image/1025_amir_coupang_oct_80k/1379/8a10cd0ecb520874ea0268986f0dc10c1be749d68f872e031e390198c2ae.jpg",
-        "soldout": false
-      },
-      {
-        "name": "해피콜 인덕션 솔라리스 다이아몬드 프라이팬, 28cm, 1개",
-        "price": 25940,
-        "rating": 4.5,
-        "reviews": 1280,
-        "checked_at": "2026-12-14 12:00",
-        "link": "https://link.coupang.com/a/jsUZeoaqNU",
-        "image": "https://thumbnail15.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/1ac1/79ba084591b482065e62e3b1cf135e7a45f5497e02b4a0872631e86f87b5.jpg",
         "soldout": false
       }
     ]
