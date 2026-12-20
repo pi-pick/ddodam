@@ -1,5 +1,34 @@
 [
   {
+    "id": "t-20261220-1",
+    "date": "2026-12-20",
+    "slot": "21시",
+    "title": "평생 여름만 있는 나라 vs 평생 겨울만 있는 나라",
+    "thread_url": "https://www.threads.com/@pi_ddodam/post/DhK2cnUEVmH",
+    "products": [
+      {
+        "name": "핫방 프리미엄 원터치 모던 난방텐트 2인용 + 보관가방",
+        "price": 20970,
+        "rating": 4.5,
+        "reviews": 9999,
+        "checked_at": "2026-12-20 20:55",
+        "link": "https://link.coupang.com/a/jDu5DqNkwC",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1119990032321141-261989fd-0093-48f6-9717-088b5064a8b5.jpg",
+        "soldout": false
+      },
+      {
+        "name": "누아트 충전식 양면발열 휴대용 커플 캠핑 손난로, 화이트",
+        "price": 18000,
+        "rating": 4.5,
+        "reviews": 547,
+        "checked_at": "2026-12-20 20:55",
+        "link": "https://link.coupang.com/a/jDu7j4AWXs",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/11/12/18/8/39fc1380-311d-492f-82e4-d32f5f15af6c.jpg",
+        "soldout": false
+      }
+    ]
+  },
+  {
     "id": "t-20261219-1",
     "date": "2026-12-19",
     "slot": "21시",
@@ -285,83 +314,6 @@
         "checked_at": "2026-12-16 11:57",
         "link": "https://link.coupang.com/a/jweWHmtBoO",
         "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/173052142194845-55fc3128-11a1-45f2-856e-2268c512975d.jpg",
-        "soldout": false
-      }
-    ]
-  },
-  {
-    "id": "t-20261215-3",
-    "date": "2026-12-15",
-    "slot": "21시",
-    "title": "난방 켜고부터 머리가 부풀고 정전기가 붙는 이유",
-    "thread_url": "https://www.threads.com/@pi_ddodam/post/Dg9-qo2kc-o",
-    "products": [
-      {
-        "name": "홈플래닛 초음파 가습기 4L, RD210/화이트&그레이",
-        "price": 23690,
-        "rating": 4.5,
-        "reviews": 52146,
-        "checked_at": "2026-12-15 20:58",
-        "link": "https://link.coupang.com/a/jvcx5lEGLQ",
-        "image": "https://t3c.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/1818749385765711-fb27e8eb-1b77-41f1-b587-3d65407d9b4f.jpg",
-        "soldout": false
-      }
-    ]
-  },
-  {
-    "id": "t-20261215-2",
-    "date": "2026-12-15",
-    "slot": "14시",
-    "title": "마흔이 코앞인데 이제야 안 것",
-    "thread_url": "https://www.threads.com/@pi_ddodam/post/Dg9OaeZEY3q",
-    "products": [
-      {
-        "name": "아카페라 심플리 디카페인 아메리카노 무라벨, 400ml, 20개",
-        "price": 21510,
-        "rating": 5.0,
-        "reviews": 9999,
-        "checked_at": "2026-12-15 13:58",
-        "link": "https://link.coupang.com/a/juIv3qzStE",
-        "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/35187806279173-0ffcdb04-fc55-4dc0-b8b0-5a88691c9fae.jpg",
-        "soldout": false
-      },
-      {
-        "name": "일리 디카프 디카페인 캡슐커피, 6.7g, 21개입, 1개",
-        "price": 9050,
-        "rating": 5.0,
-        "reviews": 9999,
-        "checked_at": "2026-12-15 14:00",
-        "link": "https://link.coupang.com/a/juIyjhQKsu",
-        "image": "https://thumbnail10.coupangcdn.com/thumbnails/remote/212x212ex/image/vendor_inventory/ccc2/034717ca3cd514681c27f00c27cae29de2cc6ec1be586353e60fe1e5fb56.jpg",
-        "soldout": false
-      }
-    ]
-  },
-  {
-    "id": "t-20261215-1",
-    "date": "2026-12-15",
-    "slot": "12시",
-    "title": "매형이 또 사고 쳤는데, 누나는 애 때문에 참는다고 한다",
-    "thread_url": "https://www.threads.com/@pi_ddodam/post/Dg9ArpTEUQQ",
-    "products": [
-      {
-        "name": "모트모트 태스크 매니저 16WEEKS 프로젝트 플래너, 화이트, 2개",
-        "price": 9990,
-        "rating": 4.5,
-        "reviews": 374,
-        "checked_at": "2026-12-15 11:57",
-        "link": "https://link.coupang.com/a/juzTWJ38lU",
-        "image": "https://thumbnail11.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/2024/07/29/18/9/ef666b02-305c-4777-a73f-30cfeff4279d.png",
-        "soldout": false
-      },
-      {
-        "name": "양키캔들 클래식, 블랙체리, 623.7g, 1개",
-        "price": 15730,
-        "rating": 4.5,
-        "reviews": 9999,
-        "checked_at": "2026-12-15 11:58",
-        "link": "https://link.coupang.com/a/juzWI3xK7U",
-        "image": "https://t1a.coupangcdn.com/thumbnails/remote/212x212ex/image/retail/images/82502392635342-33e27f0f-2ada-4f30-b38d-a15c61fe43ef.jpg",
         "soldout": false
       }
     ]
