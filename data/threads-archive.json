@@ -1,5 +1,92 @@
 [
   {
+    "id": "t-20261216-3",
+    "date": "2026-12-16",
+    "slot": "21시",
+    "title": "12월인데 편의점에서 제일 많이 팔린 게 '얼음'이라고 한다",
+    "thread_url": "https://www.threads.com/@pi_ddodam/post/DhAjUuJEUUk",
+    "products": [
+      {
+        "name": "리빙크리에이터 지켜텀 테이크아웃 컵홀더 진공 보냉 투고텀블러, 핑크+파스텔블루, 954ml",
+        "price": 31360,
+        "rating": 5,
+        "reviews": 418,
+        "checked_at": "2026-12-16 20:56",
+        "link": "https://link.coupang.com/a/jwRv8arXgq",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/27/16/8/dd252c59-63d2-44af-bc46-4e988282fc87.jpg",
+        "soldout": false
+      },
+      {
+        "name": "gomgom 곰곰 아메리카노 다크로스트, 1g, 100개입",
+        "price": 10570,
+        "rating": 4.5,
+        "reviews": 9999,
+        "checked_at": "2026-12-16 20:56",
+        "link": "https://link.coupang.com/a/jwRxxRwErk",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/239020931555227-00946862-808e-4606-9b89-4b1e82271067.jpg",
+        "soldout": false
+      }
+    ]
+  },
+  {
+    "id": "t-20261216-2",
+    "date": "2026-12-16",
+    "slot": "14시",
+    "title": "27살, 본가 살이 두 달 만에 새벽 3시 귀가로 싸웠다",
+    "thread_url": "https://www.threads.com/@pi_ddodam/post/Dg_zEE-kfCX",
+    "products": [
+      {
+        "name": "하루온 붙이는 핫팩 50g 10개입, 3개",
+        "price": 11380,
+        "rating": 4.5,
+        "reviews": 9999,
+        "checked_at": "2026-12-16 14:00",
+        "link": "https://link.coupang.com/a/jwnoM5vsoS",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2903529421943-21125d8f-c224-462a-989f-78d3b690c1f7.jpg",
+        "soldout": false
+      },
+      {
+        "name": "르까프 방한 스트링 S 넥워머 LE6O003BLK, 블랙, 2개",
+        "price": 17900,
+        "rating": 5,
+        "reviews": 331,
+        "checked_at": "2026-12-16 14:00",
+        "link": "https://link.coupang.com/a/jwnkmhYuIu",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/345857640968272-397053a2-562c-4392-8eda-945fc935dd56.jpg",
+        "soldout": false
+      }
+    ]
+  },
+  {
+    "id": "t-20261216-1",
+    "date": "2026-12-16",
+    "slot": "12시",
+    "title": "배달 42만·택시 28만, 월급 3분의 1이 길바닥에 깔렸다",
+    "thread_url": "https://www.threads.com/@pi_ddodam/post/Dg_lqrYkYn8",
+    "products": [
+      {
+        "name": "Sistema 시스테마 To Go 모듈러 분리형 2단 런치박스 도시락통 밀폐용기 3개입 세트, 1세트, 민티틸(2)+오션블루(1), 1L",
+        "price": 19900,
+        "rating": 4.5,
+        "reviews": 137,
+        "checked_at": "2026-12-16 11:57",
+        "link": "https://link.coupang.com/a/jweUATQ43o",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/267160419244378-f9ddf66a-3eff-4d9e-a031-44cd8eb9d780.jpg",
+        "soldout": false
+      },
+      {
+        "name": "해맑음 the통큰 푸짐한 동태탕 900g + 소스 150g 세트 (냉동), 1세트",
+        "price": 11190,
+        "rating": 4.5,
+        "reviews": 4008,
+        "checked_at": "2026-12-16 11:57",
+        "link": "https://link.coupang.com/a/jweWHmtBoO",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/292x292ex/image/retail/images/173052142194845-55fc3128-11a1-45f2-856e-2268c512975d.jpg",
+        "soldout": false
+      }
+    ]
+  },
+  {
     "id": "t-20261215-3",
     "date": "2026-12-15",
     "slot": "21시",
