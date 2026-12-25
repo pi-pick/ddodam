@@ -1,5 +1,34 @@
 [
   {
+    "id": "t-20261225-1",
+    "date": "2026-12-25",
+    "slot": "21시",
+    "title": "우리 집 저녁과 설거지 — \"잘 먹었어\" 다음에 누가 싱크대에 서?",
+    "thread_url": "https://www.threads.com/@pi_ddodam/post/DhXuKQNEVTp",
+    "products": [
+      {
+        "name": "탐사 주방세제 리필, 2L, 3개",
+        "price": 9990,
+        "rating": 5.0,
+        "reviews": 94607,
+        "checked_at": "2026-12-25 20:55",
+        "link": "https://link.coupang.com/a/jLNrGUa8I0",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/1025_amir_coupang_oct_80k/7169/cf8f3d25adc880c05a5d5a4028a070da5f8dd8e0bbb6311a75033ad35427.jpg",
+        "soldout": false
+      },
+      {
+        "name": "이너홈 튼튼 니트릴 고무장갑, 화이트, 중(M), 3세트",
+        "price": 13500,
+        "rating": 4.5,
+        "reviews": 10692,
+        "checked_at": "2026-12-25 20:55",
+        "link": "https://link.coupang.com/a/jLNtdOJmgu",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/7877e311-943e-43af-86f5-2c3db90df93a5815508660346170066.png",
+        "soldout": false
+      }
+    ]
+  },
+  {
     "id": "t-20261224-1",
     "date": "2026-12-24",
     "slot": "21시",
@@ -111,35 +140,6 @@
         "checked_at": "2026-12-21 20:57",
         "link": "https://link.coupang.com/a/jE9YZEUeOW",
         "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1151546354298283-0d209d1d-388e-4fec-ae63-a2bcbdebef14.jpg",
-        "soldout": false
-      }
-    ]
-  },
-  {
-    "id": "t-20261220-1",
-    "date": "2026-12-20",
-    "slot": "21시",
-    "title": "평생 여름만 있는 나라 vs 평생 겨울만 있는 나라",
-    "thread_url": "https://www.threads.com/@pi_ddodam/post/DhK2cnUEVmH",
-    "products": [
-      {
-        "name": "핫방 프리미엄 원터치 모던 난방텐트 2인용 + 보관가방",
-        "price": 20970,
-        "rating": 4.5,
-        "reviews": 9999,
-        "checked_at": "2026-12-20 20:55",
-        "link": "https://link.coupang.com/a/jDu5DqNkwC",
-        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1119990032321141-261989fd-0093-48f6-9717-088b5064a8b5.jpg",
-        "soldout": false
-      },
-      {
-        "name": "누아트 충전식 양면발열 휴대용 커플 캠핑 손난로, 화이트",
-        "price": 18000,
-        "rating": 4.5,
-        "reviews": 547,
-        "checked_at": "2026-12-20 20:55",
-        "link": "https://link.coupang.com/a/jDu7j4AWXs",
-        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/11/12/18/8/39fc1380-311d-492f-82e4-d32f5f15af6c.jpg",
         "soldout": false
       }
     ]
