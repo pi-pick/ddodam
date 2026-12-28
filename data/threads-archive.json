@@ -1,5 +1,34 @@
 [
   {
+    "id": "t-20261223-1",
+    "date": "2026-12-23",
+    "slot": "21시",
+    "title": "남편이 연말 성과급으로 82만 원 안마의자를 샀다, 상의는 \"결제 끝났어\" 한마디였다",
+    "thread_url": "https://www.threads.com/@pi_ddodam/post/DhSk9HMEd_u",
+    "products": [
+      {
+        "name": "카프 초소형 포켓 무선 마사지건, KF-G130M, 웜그레이",
+        "price": 34900,
+        "rating": 5.0,
+        "reviews": 522,
+        "checked_at": "2026-12-23 21:00",
+        "link": "https://link.coupang.com/a/jItTpLX7ka",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/490x490ex/image/rs_quotation_api/i69mmk7s/8973fd6d0a554ed1946c4ad10d628b27.jpg",
+        "soldout": false
+      },
+      {
+        "name": "인사이디 복부 온열 찜질 배 진동 허리 안마기, 화이트, IWM-A1",
+        "price": 30900,
+        "rating": 5.0,
+        "reviews": 74,
+        "checked_at": "2026-12-23 21:00",
+        "link": "https://link.coupang.com/a/jItRSGhKdU",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/490x490ex/image/retail/images/2026/10/21/18/0/176338b0-8ab4-4bd9-a154-bfd41bdecc9a.jpg",
+        "soldout": false
+      }
+    ]
+  },
+  {
     "id": "t-20261222-1",
     "date": "2026-12-22",
     "slot": "21시",

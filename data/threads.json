@@ -1,5 +1,34 @@
 [
   {
+    "id": "t-20261228-1",
+    "date": "2026-12-28",
+    "slot": "21시",
+    "title": "못 버리는 남편, 이사 4년 차 베란다가 창고가 됐다",
+    "thread_url": "https://www.threads.com/@pi_ddodam/post/DhfdBCeH0Zh",
+    "products": [
+      {
+        "name": "아이리스 국내생산 리빙박스 DDTB 39L, 투명, 3개",
+        "price": 17700,
+        "rating": 4.5,
+        "reviews": 9716,
+        "checked_at": "2026-12-28 21:00",
+        "link": "https://link.coupang.com/a/jQMrkveQrk",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/288781444980259-7d87c8c8-af9a-4433-8cb3-61f9e60c5d75.jpg",
+        "soldout": false
+      },
+      {
+        "name": "코멧 홈 심플한 리빙박스 팬트리 정리함 L, 화이트, 4개",
+        "price": 13890,
+        "rating": 5.0,
+        "reviews": 9999,
+        "checked_at": "2026-12-28 21:00",
+        "link": "https://link.coupang.com/a/jQMsS4LVK0",
+        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/7358154504414035-e7df52a4-a9e5-41d8-acf3-e902f4d8a376.jpg",
+        "soldout": false
+      }
+    ]
+  },
+  {
     "id": "t-20261227-1",
     "date": "2026-12-27",
     "slot": "21시",
@@ -111,35 +140,6 @@
         "checked_at": "2026-12-24 20:56",
         "link": "https://link.coupang.com/a/jJ8AzmWFum",
         "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/490x490ex/image/vendor_inventory/68a9/7a51db985b2ea2425537b4173568830f023cddd25751ccdf9adb59cf7b07.jpg",
-        "soldout": false
-      }
-    ]
-  },
-  {
-    "id": "t-20261223-1",
-    "date": "2026-12-23",
-    "slot": "21시",
-    "title": "남편이 연말 성과급으로 82만 원 안마의자를 샀다, 상의는 \"결제 끝났어\" 한마디였다",
-    "thread_url": "https://www.threads.com/@pi_ddodam/post/DhSk9HMEd_u",
-    "products": [
-      {
-        "name": "카프 초소형 포켓 무선 마사지건, KF-G130M, 웜그레이",
-        "price": 34900,
-        "rating": 5.0,
-        "reviews": 522,
-        "checked_at": "2026-12-23 21:00",
-        "link": "https://link.coupang.com/a/jItTpLX7ka",
-        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/490x490ex/image/rs_quotation_api/i69mmk7s/8973fd6d0a554ed1946c4ad10d628b27.jpg",
-        "soldout": false
-      },
-      {
-        "name": "인사이디 복부 온열 찜질 배 진동 허리 안마기, 화이트, IWM-A1",
-        "price": 30900,
-        "rating": 5.0,
-        "reviews": 74,
-        "checked_at": "2026-12-23 21:00",
-        "link": "https://link.coupang.com/a/jItRSGhKdU",
-        "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/490x490ex/image/retail/images/2026/10/21/18/0/176338b0-8ab4-4bd9-a154-bfd41bdecc9a.jpg",
         "soldout": false
       }
     ]
